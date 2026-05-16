@@ -1141,7 +1141,7 @@ ctrlRestart.addEventListener('click', ()=>{
 });
 
 ctrlHide.addEventListener('click', ()=>{
-  controls.classList.add('hidden');
+  controls.style.display = 'none';
 });
 
 scrub.addEventListener('input', ()=>{
@@ -1180,7 +1180,9 @@ audio.addEventListener('ended', ()=>{
 document.addEventListener('keydown', (e)=>{
   if(e.code === 'Space'){ e.preventDefault(); ctrlPlay.click(); }
   if(e.code === 'KeyR'){ ctrlRestart.click(); }
-  if(e.code === 'KeyH'){ ctrlHide.click(); }
+  if(e.code === 'KeyH'){
+    controls.style.display = (controls.style.display === 'none') ? 'flex' : 'none';
+  }
 });
 </script>
 </body>
