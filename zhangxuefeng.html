@@ -39,7 +39,24 @@
   }
   .stamp{top:calc(var(--u)*2);left:calc(var(--u)*2);}
   .stamp-r{top:calc(var(--u)*2);right:calc(var(--u)*2);}
-  .stamp-b{bottom:calc(var(--u)*2);left:50%;transform:translateX(-50%);letter-spacing:0.6em;}
+  .stamp-b{bottom:calc(var(--u)*1.2);left:50%;transform:translateX(-50%);letter-spacing:0.6em;}
+
+  /* Subtitle bar */
+  .subtitle{
+    position:absolute;left:50%;bottom:calc(var(--u)*4);
+    transform:translateX(-50%);
+    max-width:88%;text-align:center;
+    font-family:'Noto Sans SC',sans-serif;font-weight:900;
+    font-size:calc(var(--u)*2.2);letter-spacing:0.04em;
+    color:var(--bone);line-height:1.4;
+    background:rgba(0,0,0,0.55);
+    padding:calc(var(--u)*0.8) calc(var(--u)*2);
+    border-left:calc(var(--u)*0.3) solid var(--red);
+    border-right:calc(var(--u)*0.3) solid var(--red);
+    z-index:180;opacity:0;
+    text-shadow:0 1px 4px rgba(0,0,0,0.6);
+    white-space:pre-line;
+  }
 
   .flash,.flash-w,.flash-y{position:absolute;inset:0;opacity:0;pointer-events:none;z-index:160;}
   .flash{background:var(--red);}
@@ -72,35 +89,52 @@
   .controls .tc{min-width:110px;text-align:center;}
   .controls.hidden{display:none;}
 
-  /* ===== S1: 张雪峰 → 巧乐兹 / 雪碧 ===== */
-  .s1-name{
-    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-    font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*16);letter-spacing:0.04em;
-    color:var(--bone);white-space:nowrap;z-index:5;
+  /* ===== S1: 张雪峰 = 巧乐兹 / 雪碧 ===== */
+  .s1-stripes{
+    position:absolute;inset:0;z-index:1;opacity:0.18;
+    background:repeating-linear-gradient(45deg, var(--red) 0 calc(var(--u)*2), transparent calc(var(--u)*2) calc(var(--u)*6));
+    transform:translateX(-100%);
   }
-  .s1-name .ch{display:inline-block;opacity:0;}
-  .s1-arrow{
-    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-    width:calc(var(--u)*60);height:calc(var(--u)*1);
-    background:var(--red);transform-origin:left;
-    transform:translate(-50%,-50%) scaleX(0);
-    z-index:4;
-  }
-  .s1-brand{
-    position:absolute;top:50%;left:50%;
-    transform:translate(-50%,-50%);
-    display:flex;gap:calc(var(--u)*4);
-    font-family:'Anton',sans-serif;letter-spacing:0.15em;
-    font-size:calc(var(--u)*8);z-index:6;opacity:0;
-  }
-  .s1-brand span:nth-child(1){color:var(--red);}
-  .s1-brand span:nth-child(2){color:var(--bone);background:var(--red);padding:0 calc(var(--u)*1);}
-  .s1-tag{
-    position:absolute;bottom:calc(var(--u)*10);left:50%;transform:translateX(-50%);
+  .s1-news{
+    position:absolute;top:calc(var(--u)*10);left:50%;transform:translateX(-50%);
+    display:flex;align-items:center;gap:calc(var(--u)*1.2);
     font-family:'Bebas Neue',sans-serif;font-size:calc(var(--u)*1.8);
-    letter-spacing:0.5em;color:var(--bone);opacity:0;
+    letter-spacing:0.4em;color:var(--bone);opacity:0;z-index:6;
   }
+  .s1-news .dot{width:calc(var(--u)*1);height:calc(var(--u)*1);background:var(--red);border-radius:50%;}
+  .s1-news .bar{background:var(--red);color:var(--bone);padding:calc(var(--u)*0.4) calc(var(--u)*1.2);letter-spacing:0.3em;}
+
+  .s1-stack{
+    position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+    display:flex;flex-direction:column;align-items:center;
+    gap:calc(var(--u)*1.5);z-index:5;
+  }
+  .s1-box{
+    display:flex;align-items:center;gap:calc(var(--u)*2);opacity:0;
+  }
+  .s1-box .name{
+    font-family:'Noto Serif SC',serif;font-weight:900;
+    font-size:calc(var(--u)*10);letter-spacing:0.05em;
+    line-height:1;
+  }
+  .s1-box.a .name{color:var(--bone);}
+  .s1-box.b .name{color:var(--bone);background:var(--red);padding:calc(var(--u)*0.4) calc(var(--u)*1.6);}
+  .s1-box.c .name{color:var(--ink);background:var(--yellow);padding:calc(var(--u)*0.4) calc(var(--u)*1.6);}
+  .s1-box .ipa{
+    font-family:'Bebas Neue',sans-serif;font-size:calc(var(--u)*1.6);
+    letter-spacing:0.3em;color:var(--bone);opacity:0.6;
+  }
+  .s1-eq{
+    position:absolute;top:50%;left:calc(50% - var(--u)*22);transform:translateY(-50%);
+    font-family:'Anton',sans-serif;font-size:calc(var(--u)*7);color:var(--red);
+    opacity:0;z-index:6;
+  }
+  .s1-tag{
+    position:absolute;bottom:calc(var(--u)*12);left:50%;transform:translateX(-50%);
+    font-family:'Anton',sans-serif;font-size:calc(var(--u)*3.2);
+    letter-spacing:0.3em;color:var(--bone);opacity:0;white-space:nowrap;
+  }
+  .s1-tag .red{color:var(--red);}
 
   /* ===== S2: 符号绑定列表 ===== */
   .s2-title{
@@ -110,21 +144,21 @@
   }
   .s2-title .red{color:var(--red);}
   .s2-list{
-    position:absolute;top:calc(var(--u)*26);left:calc(var(--u)*8);
-    display:flex;flex-direction:column;gap:calc(var(--u)*1.2);
+    position:absolute;top:calc(var(--u)*22);left:calc(var(--u)*8);
+    display:flex;flex-direction:column;gap:calc(var(--u)*0.8);
   }
   .s2-list .item{
     font-family:'Noto Sans SC',sans-serif;font-weight:900;
-    font-size:calc(var(--u)*5.5);color:var(--bone);
+    font-size:calc(var(--u)*4);color:var(--bone);
     letter-spacing:0.1em;opacity:0;transform:translateX(-30px);
   }
   .s2-list .item .n{
     display:inline-block;font-family:'Bebas Neue',sans-serif;color:var(--red);
-    margin-right:calc(var(--u)*2);font-size:calc(var(--u)*4);vertical-align:middle;
+    margin-right:calc(var(--u)*1.5);font-size:calc(var(--u)*3);vertical-align:middle;
   }
   .s2-side{
-    position:absolute;top:calc(var(--u)*10);right:calc(var(--u)*8);
-    font-family:'Anton',sans-serif;font-size:calc(var(--u)*22);
+    position:absolute;top:calc(var(--u)*14);right:calc(var(--u)*8);
+    font-family:'Anton',sans-serif;font-size:calc(var(--u)*14);
     color:var(--red);line-height:0.9;letter-spacing:-0.04em;opacity:0;
     text-align:right;
   }
@@ -177,17 +211,17 @@
   .s5-chain{
     position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
     display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
-    gap:calc(var(--u)*1.5);width:90%;
+    gap:calc(var(--u)*1) calc(var(--u)*1);width:80%;max-width:calc(var(--u)*84);
   }
   .s5-chain .pill{
     font-family:'Noto Sans SC',sans-serif;font-weight:900;
-    font-size:calc(var(--u)*3.6);color:var(--bone);
-    padding:calc(var(--u)*0.6) calc(var(--u)*1.4);
-    border:calc(var(--u)*0.25) solid var(--bone);
-    letter-spacing:0.1em;opacity:0;
+    font-size:calc(var(--u)*2.6);color:var(--bone);
+    padding:calc(var(--u)*0.5) calc(var(--u)*1.2);
+    border:calc(var(--u)*0.2) solid var(--bone);
+    letter-spacing:0.08em;opacity:0;
   }
   .s5-chain .pill.red{background:var(--red);border-color:var(--red);color:var(--ink);}
-  .s5-chain .arr{font-family:'Anton',sans-serif;color:var(--red);font-size:calc(var(--u)*3);opacity:0;}
+  .s5-chain .arr{font-family:'Anton',sans-serif;color:var(--red);font-size:calc(var(--u)*2.2);opacity:0;}
   .s5-title{
     position:absolute;top:calc(var(--u)*8);left:50%;transform:translateX(-50%);
     font-family:'Bebas Neue',sans-serif;font-size:calc(var(--u)*2.5);
@@ -203,7 +237,7 @@
   .s6-q{
     position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
     font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*14);color:var(--bone);
+    font-size:calc(var(--u)*9);color:var(--bone);
     letter-spacing:0.05em;white-space:nowrap;z-index:5;
   }
   .s6-q .ch{display:inline-block;opacity:0;}
@@ -274,7 +308,7 @@
   .s9-cell{
     display:flex;align-items:center;justify-content:center;
     font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*10);letter-spacing:0.1em;
+    font-size:calc(var(--u)*7);letter-spacing:0.1em;
     opacity:0;position:relative;overflow:hidden;
   }
   .s9-cell:nth-child(1){background:var(--ink);color:var(--bone);}
@@ -293,17 +327,17 @@
 
   /* ===== S10: 锅甩到自己 ===== */
   .s10-row{
-    position:absolute;left:calc(var(--u)*8);right:calc(var(--u)*8);
+    position:absolute;left:calc(var(--u)*10);right:calc(var(--u)*10);
     display:flex;justify-content:space-between;align-items:center;
     font-family:'Noto Sans SC',sans-serif;font-weight:900;
-    font-size:calc(var(--u)*4);color:var(--bone);opacity:0;
+    font-size:calc(var(--u)*3);color:var(--bone);opacity:0;
   }
-  .s10-row .blame{color:var(--red);font-family:'Anton',sans-serif;letter-spacing:0.1em;font-size:calc(var(--u)*4.5);}
+  .s10-row .blame{color:var(--red);font-family:'Anton',sans-serif;letter-spacing:0.1em;font-size:calc(var(--u)*3.4);}
   .s10-row .arr{font-family:'Anton',sans-serif;color:var(--bone);opacity:0.5;}
-  .s10-r1{top:calc(var(--u)*20);}
-  .s10-r2{top:calc(var(--u)*32);}
-  .s10-r3{top:calc(var(--u)*44);}
-  .s10-r4{top:calc(var(--u)*56);}
+  .s10-r1{top:calc(var(--u)*22);}
+  .s10-r2{top:calc(var(--u)*30);}
+  .s10-r3{top:calc(var(--u)*38);}
+  .s10-r4{top:calc(var(--u)*46);}
   .s10-stamp{
     position:absolute;bottom:calc(var(--u)*10);left:50%;transform:translate(-50%,0) rotate(-6deg);
     border:calc(var(--u)*0.5) solid var(--red);color:var(--red);
@@ -316,7 +350,7 @@
   .s11-mid{
     position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
     font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*18);color:var(--bone);
+    font-size:calc(var(--u)*9);color:var(--bone);
     letter-spacing:0.05em;white-space:nowrap;
   }
   .s11-mid .ch{display:inline-block;opacity:0;}
@@ -367,8 +401,9 @@
   }
   .s13-line{
     font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*5);color:var(--bone);
+    font-size:calc(var(--u)*3.6);color:var(--bone);
     letter-spacing:0.04em;opacity:0;white-space:nowrap;
+    text-align:center;
   }
   .s13-line .r{color:var(--red);}
   .s13-line .strike{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:calc(var(--u)*0.4);color:var(--grey);}
@@ -376,9 +411,9 @@
   /* ===== S14: 叙事崩塌 ===== */
   .s14-words{
     position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
-    display:flex;gap:calc(var(--u)*4);
+    display:flex;gap:calc(var(--u)*3);
     font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*11);color:var(--bone);
+    font-size:calc(var(--u)*6);color:var(--bone);
     letter-spacing:0.04em;white-space:nowrap;
   }
   .s14-words .w{display:inline-block;opacity:0;}
@@ -400,7 +435,7 @@
   }
   .s15-final .l1{
     font-family:'Noto Serif SC',serif;font-weight:900;
-    font-size:calc(var(--u)*12);color:var(--bone);
+    font-size:calc(var(--u)*8);color:var(--bone);
     letter-spacing:0.08em;opacity:0;white-space:nowrap;
   }
   .s15-final .l1 .r{color:var(--red);}
@@ -430,14 +465,20 @@
   <div class="stamp-r" id="stampR">00:00</div>
   <div class="stamp-b">努 力 没 有 尽 头</div>
 
+  <div class="subtitle" id="subtitle"></div>
+
   <!-- S1 -->
   <div class="shot s1" id="s1">
-    <div class="s1-name" id="s1name">
-      <span class="ch">张</span><span class="ch">雪</span><span class="ch">峰</span>
+    <div class="s1-stripes" id="s1stripes"></div>
+    <div class="s1-news" id="s1news">
+      <span class="dot"></span><span class="bar">BREAKING</span><span>NEW MASCOT · 2026</span>
     </div>
-    <div class="s1-arrow" id="s1arrow"></div>
-    <div class="s1-brand" id="s1brand"><span>巧乐兹</span><span>雪 碧</span></div>
-    <div class="s1-tag" id="s1tag">A NEW MASCOT FOR THE BURNT-OUT</div>
+    <div class="s1-stack" id="s1stack">
+      <div class="s1-box a"><span class="name">张雪峰</span><span class="ipa">ZHANG XUE-FENG</span></div>
+      <div class="s1-box b"><span class="name">巧乐兹</span><span class="ipa">QIAO LE ZI</span></div>
+      <div class="s1-box c"><span class="name">雪 碧</span><span class="ipa">SPRITE</span></div>
+    </div>
+    <div class="s1-tag" id="s1tag"><span class="red">代言人</span> · THE NEW FACE</div>
   </div>
 
   <!-- S2 -->
@@ -612,6 +653,89 @@
 <script>
 const $ = id => document.getElementById(id);
 const shots = ['s1','s2','s3','s4','s5','s6','s7','s8','s9','s10','s11','s12','s13','s14','s15'];
+
+// === Subtitles: [startSec, text] ===
+const SUBS = [
+  [0.0,  "张雪峰，很快地被大众接受"],
+  [3.6,  "成为了——巧乐兹、雪碧的代言人"],
+  [8.0,  "为什么这个梗会这么快被大家接受？"],
+  [11.5, "张雪峰这个名字背后，本来就绑定着一整套东西："],
+  [15.5, "考试、升学、专业选择"],
+  [19.0, "就业焦虑、上岸"],
+  [22.0, "普通人靠努力改变命运"],
+  [25.5, ""],
+  [28.0, "所以这次被解构的，不只是张雪峰这个人"],
+  [31.5, "还有那句年轻人从小听到大的话——"],
+  [34.5, "再努力一点，人生就会好了"],
+  [37.5, "可现在很多人已经不信了"],
+  [40.5, "以前叫"先苦后甜""],
+  [43.5, "高考苦一点，大学就好了"],
+  [47.0, "大学苦一点，工作就好了"],
+  [50.5, "工作苦一点，熬几年就稳定了"],
+  [54.5, ""],
+  [56.5, "但现在呢？"],
+  [58.5, "高考后面是绩点"],
+  [60.5, "绩点后面是考研"],
+  [62.5, "考研后面是就业"],
+  [64.5, "就业后面是加班"],
+  [66.5, "加班后面是裁员、房贷、婚育、养老"],
+  [71.5, "每一关都有人说：再坚持一下"],
+  [76.0, "但没人告诉你——"],
+  [78.5, "哪里才是岸？"],
+  [82.5, "这才是我们真正反感的地方"],
+  [87.5, ""],
+  [90.0, "努力，没有尽头"],
+  [93.0, "你努力读书，门槛提高了"],
+  [97.0, "你努力考研，学历贬值了"],
+  [101.0,"你努力考证，证书变标配了"],
+  [105.0,"你努力加班，加班变默认了"],
+  [109.5,""],
+  [110.5,"最后回头一看——"],
+  [113.0,"努力之后，还是呆在原地"],
+  [117.5,""],
+  [122.0,"所以年轻人说"躺平""牛马""班味""发疯""],
+  [126.5,"不是因为他们突然废了"],
+  [129.5,"而是他们开始怀疑——"],
+  [132.0,"我到底是在奋斗，还是在作无用功？"],
+  [137.5,""],
+  [138.5,"更恶心的是，锅往往就甩到了自己身上"],
+  [143.0,"就业难，是你不够优秀"],
+  [146.5,"工资低，是你认知不够"],
+  [150.0,"焦虑崩溃，是你抗压不行"],
+  [153.5,"去世了，那不是你自己作的吗？"],
+  [157.5,""],
+  [158.5,"反正大家永远没问题"],
+  [161.5,"有问题的，永远是你"],
+  [166.5,""],
+  [170.0,"张雪峰刚好站在这个符号位置上"],
+  [174.0,"他讲的就是选专业、找工作、考研、上岸"],
+  [178.5,"普通人怎么靠规划，改变命运"],
+  [183.5,""],
+  [184.5,"不是不想上岸，是岸上也在加班"],
+  [188.5,"不是不想赢，是赢了一关还有下一关"],
+  [192.5,"不是不想努力，是努力越来越像续命"],
+  [197.0,""],
+  [198.0,"当"努力、规划、上岸、改变命运"这套叙事崩塌——"],
+  [202.5,"他也会跟着一起被反噬"],
+  [205.5,"努力，不一定会有尽头"],
+];
+
+const subEl = $('subtitle');
+let lastSubIdx = -1;
+function updateSubtitle(t){
+  let idx = -1;
+  for(let i=0;i<SUBS.length;i++){ if(SUBS[i][0] <= t) idx = i; else break; }
+  if(idx === lastSubIdx) return;
+  lastSubIdx = idx;
+  const text = idx>=0 ? SUBS[idx][1] : '';
+  if(text){
+    subEl.textContent = text;
+    subEl.style.opacity = '1';
+  } else {
+    subEl.style.opacity = '0';
+  }
+}
+
 function showShot(id){
   shots.forEach(s => $(s).classList.toggle('on', s===id));
 }
@@ -627,16 +751,22 @@ function buildTimeline(){
 
   // ===== S1: 0 - 11s ====================================================
   tl.call(()=>showShot('s1'), null, 0);
-  tl.from('#s1name .ch', {y:60, opacity:0, stagger:0.12, duration:0.45, ease:'power3.out'}, 0.3);
-  tl.to('#s1name .ch', {opacity:1, duration:0.01, stagger:0.12}, 0.3);
-  tl.to('#s1arrow', {scaleX:1, duration:0.4, ease:'power2.in'}, 2.4);
-  tl.call(()=>flash($('flash'),0.18), null, 2.9);
-  tl.to('#s1name', {opacity:0, duration:0.2}, 2.9);
-  tl.fromTo('#s1brand', {opacity:0, scale:1.2}, {opacity:1, scale:1, duration:0.4, ease:'power3.out'}, 3.0);
-  tl.to('#s1brand span', {y:[-6,6,-3,0], duration:0.5, stagger:0.06}, 3.4);
-  tl.to('#s1tag', {opacity:0.7, duration:0.4}, 4.0);
-  tl.to('#s1brand', {scale:1.05, duration:0.6, yoyo:true, repeat:2, ease:'sine.inOut'}, 5.0);
-  tl.to(['#s1brand','#s1tag','#s1arrow'], {opacity:0, duration:0.4}, 10.4);
+  tl.to('#s1stripes', {x:'0%', duration:0.6, ease:'power3.out'}, 0.2);
+  tl.fromTo('#s1news', {opacity:0, y:-10}, {opacity:0.85, y:0, duration:0.4}, 0.5);
+  tl.to('#s1news .dot', {opacity:0.2, duration:0.4, yoyo:true, repeat:-1, ease:'sine.inOut'}, 0.9);
+  // 张雪峰 lands
+  tl.fromTo('.s1-box.a', {opacity:0, x:-60}, {opacity:1, x:0, duration:0.45, ease:'power3.out'}, 1.6);
+  tl.call(()=>flash($('flash'),0.10), null, 1.9);
+  // 巧乐兹 slams in
+  tl.fromTo('.s1-box.b', {opacity:0, x:80, scale:1.3}, {opacity:1, x:0, scale:1, duration:0.45, ease:'back.out(2)'}, 3.6);
+  tl.call(()=>flash($('flashY'),0.10), null, 3.85);
+  // 雪碧 slams in
+  tl.fromTo('.s1-box.c', {opacity:0, x:-80, scale:1.3}, {opacity:1, x:0, scale:1, duration:0.45, ease:'back.out(2)'}, 5.4);
+  tl.call(()=>flash($('flash'),0.10), null, 5.65);
+  // 代言人 stamp
+  tl.fromTo('#s1tag', {opacity:0, scale:1.4, rotation:-4}, {opacity:1, scale:1, rotation:0, duration:0.4, ease:'back.out(2)'}, 7.0);
+  tl.to('#s1tag', {scale:1.04, duration:0.5, yoyo:true, repeat:2, ease:'sine.inOut'}, 7.6);
+  tl.to(['#s1stack','#s1tag','#s1news','#s1stripes'], {opacity:0, duration:0.4}, 10.4);
 
   // ===== S2: 11 - 28s ===================================================
   tl.call(()=>showShot('s2'), null, 11);
@@ -826,6 +956,7 @@ scrub.addEventListener('input', ()=>{
   tl.pause();
   tl.time(t);
   audio.currentTime = Math.min(audio.duration||194.7, t);
+  lastSubIdx = -1; updateSubtitle(t);
   ctrlPlay.textContent = '▶';
 });
 scrub.addEventListener('change', ()=>{
@@ -840,6 +971,7 @@ audio.addEventListener('timeupdate', ()=>{
   scrub.value = t;
   ctrlTc.textContent = fmtTime(t) + ' / 03:14';
   stampR.textContent = fmtTime(t);
+  updateSubtitle(t);
   // re-sync timeline if drift > 0.25s
   if(tl && !tl.paused() && Math.abs(tl.time() - t) > 0.25){
     tl.time(t);
