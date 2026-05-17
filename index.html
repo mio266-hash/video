@@ -7,43 +7,102 @@
   <meta name="description" content="A poster & artwork gallery." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
-  <header class="site-header">
-    <a href="#" class="logo">
+<body class="is-loading">
+
+  <!-- ============ Preloader ============ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-label">Loading</div>
+      <div class="preloader-count"><span id="preloaderNum">000</span><span class="pct">%</span></div>
+      <div class="preloader-bar"><span id="preloaderBar"></span></div>
+    </div>
+  </div>
+
+  <!-- ============ Grain overlay ============ -->
+  <div class="grain"></div>
+
+  <!-- ============ Custom cursor ============ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="siteHeader">
+    <a href="#top" class="logo" data-magnetic>
       <span class="logo-mark">◇</span>
       <span class="logo-text">WORKS</span>
     </a>
     <nav class="nav">
-      <a href="#gallery" class="nav-link active">Gallery</a>
-      <a href="#about" class="nav-link">About</a>
+      <a href="#gallery" class="nav-link active" data-magnetic>Gallery</a>
+      <a href="#about" class="nav-link" data-magnetic>About</a>
+      <span class="nav-time" id="navTime">—</span>
     </nav>
   </header>
 
-  <main>
+  <main id="top">
+
+    <!-- ============ Hero ============ -->
     <section class="hero">
-      <p class="hero-eyebrow">Portfolio · 2026</p>
+      <p class="hero-eyebrow reveal">
+        <span class="eyebrow-dot"></span>
+        <span data-split>Portfolio · 2026</span>
+      </p>
       <h1 class="hero-title">
-        Collected <em>Works</em><br />
-        &amp; Posters
+        <span class="line"><span data-split-words>Collected <em>Works</em></span></span>
+        <span class="line"><span data-split-words>&amp; Posters</span></span>
       </h1>
-      <p class="hero-sub">A growing wall of pieces I love.</p>
+      <div class="hero-foot">
+        <p class="hero-sub reveal" data-split>A growing wall of pieces I love.</p>
+        <a href="#gallery" class="hero-scroll reveal" data-magnetic>
+          <span>Scroll</span>
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M7 13L1 7M7 13L13 7" stroke="currentColor" stroke-width="1.2"/></svg>
+        </a>
+      </div>
     </section>
 
+    <!-- ============ Marquee strip ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Works</span><span class="dot">●</span>
+        <span>Posters</span><span class="dot">●</span>
+        <span>Selected</span><span class="dot">●</span>
+        <span>2024 / 2026</span><span class="dot">●</span>
+        <span>Works</span><span class="dot">●</span>
+        <span>Posters</span><span class="dot">●</span>
+        <span>Selected</span><span class="dot">●</span>
+        <span>2024 / 2026</span><span class="dot">●</span>
+      </div>
+    </div>
+
+    <!-- ============ Gallery ============ -->
     <section id="gallery" class="gallery-section">
+      <div class="gallery-head">
+        <div>
+          <p class="section-eyebrow">/ 01 — Index</p>
+          <h2 class="section-title">Selected <em>works</em></h2>
+        </div>
+        <p class="section-meta"><span id="workCount">—</span> pieces</p>
+      </div>
       <div class="gallery" id="gallery"></div>
     </section>
 
+    <!-- ============ About ============ -->
     <section id="about" class="about-section">
-      <p>—— end of the wall ——</p>
+      <p class="section-eyebrow">/ 02 — End</p>
+      <p class="about-line">—— end of the wall ——</p>
     </section>
   </main>
 
+  <!-- ============ Lightbox ============ -->
   <div class="lightbox" id="lightbox" hidden>
-    <button class="lightbox-close" aria-label="Close">×</button>
-    <img class="lightbox-img" alt="" />
+    <button class="lightbox-close" aria-label="Close">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 3L17 17M17 3L3 17" stroke="currentColor" stroke-width="1.2"/></svg>
+    </button>
+    <div class="lightbox-stage">
+      <img class="lightbox-img" alt="" />
+    </div>
     <p class="lightbox-caption"></p>
   </div>
 
