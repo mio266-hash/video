@@ -60,7 +60,7 @@
     [...text].forEach((c, i) => {
       const span = document.createElement('span');
       span.className = 'char';
-      span.textContent = c === ' ' ? ' ' : c;
+      span.textContent = c === ' ' ? ' ' : c;
       span.style.transitionDelay = (i * 18) + 'ms';
       el.appendChild(span);
     });
@@ -134,11 +134,71 @@
   updateTime();
   setInterval(updateTime, 30000);
 
+  document.getElementById('footYear').textContent = new Date().getFullYear();
+
   /* ============ Gallery render ============ */
-  const gallery = document.querySelector('.gallery');
+  const gallery = document.getElementById('gallery');
   const works = window.WORKS || [];
   document.getElementById('workCount').textContent = String(works.length).padStart(3, '0');
 
+  /* category index */
+  const categories = [];
+  const catMap = new Map();
+  works.forEach((w) => {
+    if (!catMap.has(w.category)) {
+      catMap.set(w.category, 0);
+      categories.push(w.category);
+    }
+    catMap.set(w.category, catMap.get(w.category) + 1);
+  });
+  document.getElementById('catCount').textContent = String(categories.length).padStart(2, '0');
+
+  /* filter chips */
+  const filterBar = document.getElementById('filterBar');
+  const allChip = makeChip('All', works.length, true);
+  allChip.dataset.cat = '__all__';
+  filterBar.appendChild(allChip);
+  categories.forEach((c) => {
+    const chip = makeChip(c, catMap.get(c), false);
+    chip.dataset.cat = c;
+    filterBar.appendChild(chip);
+  });
+
+  function makeChip(label, count, active) {
+    const a = document.createElement('button');
+    a.className = 'filter-chip' + (active ? ' active' : '');
+    a.dataset.magnetic = '';
+    a.innerHTML = `<span>${label}</span><span class="count">${String(count).padStart(3, '0')}</span>`;
+    a.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+    a.addEventListener('mouseleave', () => {
+      document.body.classList.remove('cursor-hover');
+      a.style.transform = '';
+    });
+    a.addEventListener('mousemove', (e) => {
+      const r = a.getBoundingClientRect();
+      const x = e.clientX - (r.left + r.width / 2);
+      const y = e.clientY - (r.top + r.height / 2);
+      a.style.transform = `translate(${x * 0.2}px, ${y * 0.3}px)`;
+    });
+    return a;
+  }
+
+  filterBar.addEventListener('click', (e) => {
+    const chip = e.target.closest('.filter-chip');
+    if (!chip) return;
+    document.querySelectorAll('.filter-chip').forEach((c) => c.classList.remove('active'));
+    chip.classList.add('active');
+    const cat = chip.dataset.cat;
+    let visible = 0;
+    document.querySelectorAll('.card').forEach((card) => {
+      const show = cat === '__all__' || card.dataset.category === cat;
+      card.classList.toggle('is-hidden', !show);
+      if (show) visible++;
+    });
+    document.getElementById('workCount').textContent = String(visible).padStart(3, '0');
+  });
+
+  /* card render */
   const cardIO = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
       if (e.isIntersecting) {
@@ -146,13 +206,14 @@
         cardIO.unobserve(e.target);
       }
     });
-  }, { threshold: 0.05, rootMargin: '0px 0px -80px 0px' });
+  }, { threshold: 0.05, rootMargin: '0px 0px -60px 0px' });
 
   works.forEach((work, i) => {
     const card = document.createElement('a');
     card.className = 'card';
     card.href = work.image;
-    card.style.transitionDelay = ((i % 8) * 80) + 'ms';
+    card.dataset.category = work.category || '';
+    card.style.transitionDelay = ((i % 8) * 70) + 'ms';
 
     const inner = document.createElement('div');
     inner.className = 'card-inner';
@@ -170,6 +231,13 @@
       img.replaceWith(ph);
     };
     inner.appendChild(img);
+
+    if (work.category) {
+      const cat = document.createElement('div');
+      cat.className = 'card-cat';
+      cat.textContent = work.category;
+      inner.appendChild(cat);
+    }
 
     const overlay = document.createElement('div');
     overlay.className = 'card-overlay';
@@ -197,7 +265,7 @@
       const r = card.getBoundingClientRect();
       const px = (e.clientX - r.left) / r.width - 0.5;
       const py = (e.clientY - r.top) / r.height - 0.5;
-      inner.style.transform = `rotateY(${px * 6}deg) rotateX(${-py * 6}deg)`;
+      inner.style.transform = `rotateY(${px * 5}deg) rotateX(${-py * 5}deg)`;
     });
 
     card.addEventListener('click', (e) => {
@@ -212,13 +280,17 @@
   /* ============ Lightbox ============ */
   const lightbox = document.getElementById('lightbox');
   const lbImg = lightbox.querySelector('.lightbox-img');
-  const lbCap = lightbox.querySelector('.lightbox-caption');
+  const lbTitle = document.getElementById('lbTitle');
+  const lbAuthor = document.getElementById('lbAuthor');
+  const lbCat = document.getElementById('lbCat');
   const lbClose = lightbox.querySelector('.lightbox-close');
 
   function openLightbox(work) {
     lbImg.src = work.image;
     lbImg.alt = work.title || '';
-    lbCap.textContent = work.title || '';
+    lbTitle.textContent = work.title || '—';
+    lbAuthor.textContent = work.author || '—';
+    lbCat.textContent = work.category || '—';
     lightbox.hidden = false;
     document.body.style.overflow = 'hidden';
   }

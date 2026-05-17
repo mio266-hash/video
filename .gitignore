@@ -9,3 +9,4 @@
 *.orf
 *.rw2
 *.raf
+__pycache__/
