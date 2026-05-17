@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI 短视频工作流 · One More Thing</title>
+<style>
+  :root{
+    --bg:#000;
+    --fg:#f5f5f7;
+    --muted:#86868b;
+    --accent:#2997ff;
+    --warn:#ff9f0a;
+    --good:#30d158;
+    --line:rgba(255,255,255,.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);color:var(--fg);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    line-height:1.4;
+  }
+  section{
+    min-height:100vh;
+    padding:14vh 8vw;
+    display:flex;flex-direction:column;justify-content:center;
+    position:relative;
+    border-bottom:1px solid var(--line);
+  }
+  .eyebrow{
+    font-size:14px;letter-spacing:.3em;color:var(--accent);
+    text-transform:uppercase;margin-bottom:24px;font-weight:600;
+  }
+  h1{
+    font-size:clamp(48px,8vw,128px);
+    font-weight:700;letter-spacing:-.04em;line-height:1.05;
+    background:linear-gradient(180deg,#fff 0%,#a1a1a6 100%);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    background-clip:text;
+  }
+  h2{
+    font-size:clamp(36px,5.5vw,84px);
+    font-weight:700;letter-spacing:-.03em;line-height:1.08;
+    margin-bottom:32px;
+  }
+  h3{
+    font-size:clamp(22px,2.4vw,32px);
+    font-weight:600;letter-spacing:-.01em;margin-bottom:12px;
+  }
+  p,li{
+    font-size:clamp(17px,1.4vw,21px);
+    color:var(--muted);max-width:760px;
+  }
+  .lede{
+    font-size:clamp(22px,2.2vw,32px);
+    color:#d2d2d7;max-width:880px;margin-top:24px;font-weight:400;
+  }
+  .pill{
+    display:inline-block;padding:6px 14px;border:1px solid var(--line);
+    border-radius:999px;font-size:13px;color:var(--fg);
+    margin-right:8px;margin-bottom:8px;
+  }
+  .step-num{
+    font-size:clamp(140px,22vw,320px);
+    font-weight:800;letter-spacing:-.06em;
+    background:linear-gradient(180deg,rgba(255,255,255,.18) 0%,rgba(255,255,255,0) 100%);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    background-clip:text;
+    position:absolute;top:6vh;right:6vw;line-height:1;pointer-events:none;
+    user-select:none;
+  }
+  .grid{
+    display:grid;gap:32px;margin-top:48px;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    max-width:1200px;
+  }
+  .card{
+    padding:32px;border:1px solid var(--line);border-radius:24px;
+    background:linear-gradient(180deg,rgba(255,255,255,.03) 0%,rgba(255,255,255,0) 100%);
+    transition:transform .4s ease, border-color .4s ease;
+  }
+  .card:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.2)}
+  .card .k{font-size:13px;color:var(--accent);letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px}
+  .card p{font-size:16px;color:var(--muted);margin-top:8px}
+  .pain{border-left:3px solid var(--warn);padding:8px 0 8px 24px;margin:16px 0;max-width:760px}
+  .pain .label{color:var(--warn);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+  .pain p{margin-top:6px;color:#d2d2d7}
+  .tip{border-left:3px solid var(--good);padding:8px 0 8px 24px;margin:16px 0;max-width:760px}
+  .tip .label{color:var(--good);font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+  .tip p{margin-top:6px;color:#d2d2d7}
+  .flow{
+    display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;align-items:center;
+  }
+  .flow .node{
+    padding:14px 22px;border:1px solid var(--line);border-radius:14px;
+    font-size:15px;color:#d2d2d7;background:rgba(255,255,255,.02);
+  }
+  .flow .arrow{color:var(--muted);font-size:18px}
+  nav{
+    position:fixed;top:0;left:0;right:0;
+    backdrop-filter:saturate(180%) blur(20px);
+    background:rgba(0,0,0,.7);
+    border-bottom:1px solid var(--line);
+    z-index:100;padding:14px 6vw;
+    display:flex;justify-content:space-between;align-items:center;
+    font-size:14px;
+  }
+  nav .logo{font-weight:700;letter-spacing:-.01em}
+  nav .links a{
+    color:var(--muted);text-decoration:none;margin-left:24px;
+    transition:color .2s;
+  }
+  nav .links a:hover{color:var(--fg)}
+  .hero{
+    text-align:center;align-items:center;
+    background:radial-gradient(ellipse at 50% 30%,rgba(41,151,255,.15) 0%,transparent 60%);
+  }
+  .hero .lede{margin-left:auto;margin-right:auto}
+  .scroll-hint{
+    position:absolute;bottom:48px;left:50%;transform:translateX(-50%);
+    color:var(--muted);font-size:12px;letter-spacing:.3em;
+    animation:bounce 2s infinite;
+  }
+  @keyframes bounce{
+    0%,100%{transform:translate(-50%,0)}
+    50%{transform:translate(-50%,-8px)}
+  }
+  .closing{
+    text-align:center;align-items:center;
+    background:radial-gradient(ellipse at 50% 50%,rgba(255,159,10,.12) 0%,transparent 60%);
+  }
+  .closing h2{
+    background:linear-gradient(180deg,#fff 0%,#a1a1a6 100%);
+    -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+    background-clip:text;
+  }
+  .meta{color:var(--muted);font-size:14px;margin-top:80px;letter-spacing:.05em}
+  .stage-tag{
+    display:inline-block;font-size:14px;color:var(--accent);
+    letter-spacing:.2em;text-transform:uppercase;margin-bottom:16px;font-weight:600;
+  }
+  @media (max-width:640px){
+    section{padding:12vh 6vw}
+    .step-num{font-size:120px;top:8vh;right:4vw}
+    nav .links a{margin-left:14px;font-size:13px}
+  }
+  .fade{opacity:0;transform:translateY(40px);transition:opacity .9s ease,transform .9s ease}
+  .fade.in{opacity:1;transform:translateY(0)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">AI 短视频 · 七步流</div>
+  <div class="links">
+    <a href="#viewpoint">观点</a>
+    <a href="#script">文案</a>
+    <a href="#voice">配音</a>
+    <a href="#produce">制作</a>
+    <a href="#tune">调整</a>
+    <a href="#export">导出</a>
+    <a href="#cover">封面</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="eyebrow">A New Workflow</div>
+  <h1>一个人，<br/>一条流水线，<br/>一支短视频。</h1>
+  <p class="lede">从挖矿、到文案、到配音、到剪辑、到封面 —— 全部交给 AI。<br/>这是我自己跑通的七步工作流，包括踩过的坑。</p>
+  <div class="scroll-hint">SCROLL ↓</div>
+</section>
+
+<!-- STEP 1 -->
+<section id="viewpoint" class="fade">
+  <div class="step-num">01</div>
+  <div class="stage-tag">Step One · 观点</div>
+  <h2>观点，<br/>是这条流水线的源头。</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="k">路径 A</div>
+      <h3>自己挖矿</h3>
+      <p>平时收集、归档、积累自己的观察。原料质量决定一切。</p>
+    </div>
+    <div class="card">
+      <div class="k">路径 B · 蹭热点</div>
+      <h3>把链接丢给 Agent</h3>
+      <p>找一条播放量爆炸的视频，把地址甩给 Agent，让它总结所有观点，再让它推荐几个/几套新观点。</p>
+    </div>
+  </div>
+  <div class="tip">
+    <div class="label">SKILL 化机会</div>
+    <p>这一步完全可以封装成一个 Skill：输入链接 → 输出观点矩阵。</p>
+  </div>
+</section>
+
+<!-- STEP 2 -->
+<section id="script" class="fade">
+  <div class="step-num">02</div>
+  <div class="stage-tag">Step Two · 文案</div>
+  <h2>观点喂给 AI，<br/>Skill 吐出文案。</h2>
+  <p class="lede">流程简单，但 Skill 本身有非常大、非常大、非常大的优化空间。</p>
+  <div class="pain">
+    <div class="label">待优化</div>
+    <p>当前 Skill 产出的文案还需要人工大量打磨 —— 这是整条链路里最值得反复迭代的一环。</p>
+  </div>
+</section>
+
+<!-- STEP 3 -->
+<section id="voice" class="fade">
+  <div class="step-num">03</div>
+  <div class="stage-tag">Step Three · 配音</div>
+  <h2>让 AI 先断句，<br/>再让 AI 开口。</h2>
+  <div class="flow">
+    <div class="node">文案</div><div class="arrow">→</div>
+    <div class="node">AI 用逗号标停顿</div><div class="arrow">→</div>
+    <div class="node">复制进 MiniMax</div><div class="arrow">→</div>
+    <div class="node">AI 配音</div>
+  </div>
+  <p style="margin-top:32px">关键动作：用逗号显式分气口，配音的节奏才不会塌。</p>
+</section>
+
+<!-- STEP 4 -->
+<section id="produce" class="fade">
+  <div class="step-num">04</div>
+  <div class="stage-tag">Step Four · 制作</div>
+  <h2>果粒模板 + 文案 + 配音,<br/>三件套丢给 Claude Code。</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="pill">模板</span>
+      <span class="pill">文案</span>
+      <span class="pill">配音</span>
+      <h3 style="margin-top:16px">一次性交付</h3>
+      <p>不要分批喂，三件套一次性给到 Claude Code,让它自己拼装。</p>
+    </div>
+    <div class="card">
+      <div class="k">下一步实验</div>
+      <h3>气口 + 时间戳文档</h3>
+      <p>先让 AI 单独产出一份带气口标注和时间戳的中间文档,再去生成视频 —— 也许能省下后面好几轮调整。</p>
+    </div>
+  </div>
+  <div class="pain">
+    <div class="label">踩坑记录</div>
+    <p>用果粒文档反推 Skill 试过一次,效果不理想;让 Codex 直接许愿做也不行。反而是把所有东西"直接丢到一起"在 Codex 里效果更好。<br/><br/>没用 Claude 做这步的原因很朴素 —— 5 小时额度用光了。</p>
+  </div>
+</section>
+
+<!-- STEP 5 -->
+<section id="tune" class="fade">
+  <div class="step-num">05</div>
+  <div class="stage-tag">Step Five · 调整</div>
+  <h2>三轴对齐,<br/>是目前最磨人的事。</h2>
+  <div class="flow">
+    <div class="node">字幕</div><div class="arrow">⇄</div>
+    <div class="node">配音</div><div class="arrow">⇄</div>
+    <div class="node">内容</div>
+  </div>
+  <p style="margin-top:32px">效果不满意的地方,截图给 Agent,让它重修。</p>
+  <div class="pain">
+    <div class="label">最大痛点</div>
+    <p>三轴对齐要反复来好几轮。下一步要试的:能不能一键出齐。</p>
+  </div>
+</section>
+
+<!-- STEP 6 -->
+<section id="export" class="fade">
+  <div class="step-num">06</div>
+  <div class="stage-tag">Step Six · 导出</div>
+  <h2>录屏只是过渡方案。</h2>
+  <div class="grid">
+    <div class="card">
+      <div class="k">理想态</div>
+      <h3>Agent 内置导出</h3>
+      <p>让 Agent 加上录制/导出能力,或者找一个 Skill,直接吐出 MP4。</p>
+    </div>
+    <div class="card">
+      <div class="k">现状</div>
+      <h3>OBS 录屏顶上</h3>
+      <p>昨天额度烧光,为了省 token 没把导出调通,临时用 OBS 录屏过渡。</p>
+    </div>
+  </div>
+</section>
+
+<!-- STEP 7 -->
+<section id="music" class="fade">
+  <div class="step-num">07</div>
+  <div class="stage-tag">Step Seven · 音乐</div>
+  <h2>还在剪映里古法手挑。</h2>
+  <p class="lede">这一步还没动过 AI,理论上完全可以让 Agent 根据情绪/节奏自动选曲、自动卡点。下一轮的实验目标。</p>
+</section>
+
+<!-- STEP 8 -->
+<section id="cover" class="fade">
+  <div class="step-num">08</div>
+  <div class="stage-tag">Step Eight · 封面</div>
+  <h2>不要凭空想,<br/>让 AI 推一个设计师。</h2>
+  <div class="flow">
+    <div class="node">把内容发给 GPT / Codex</div><div class="arrow">→</div>
+    <div class="node">让它推荐设计师风格</div><div class="arrow">→</div>
+    <div class="node">按设计师名字产出封面</div>
+  </div>
+  <p style="margin-top:32px">"按某某风格"比"做一个好看的封面"高效一万倍。</p>
+</section>
+
+<!-- CLOSING -->
+<section class="closing fade">
+  <div class="eyebrow">One More Thing</div>
+  <h2>真正的瓶颈,<br/>不是 AI,是对齐。</h2>
+  <p class="lede">观点、文案、配音、字幕、画面、音乐、封面 —— 七条轴。<br/>谁先解决"一键对齐",谁就拿走这条赛道。</p>
+  <div class="meta">A workflow note · 2026</div>
+</section>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in') });
+  },{threshold:.15});
+  document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
