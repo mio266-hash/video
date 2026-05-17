@@ -1,0 +1,1 @@
+import{a as s,e as a,o as e,c as o,u as t,f as p}from"./entry.06ae7dd6.js";import{I as r}from"./next.bfda0346.js";const m=p(s({__name:"icon-prev",props:{},emits:[],setup:(s,{emit:p})=>(a(),(s,a)=>(e(),o(t(r),{class:"icon-prev"})))}),[["__scopeId","data-v-86967228"]]);export{m as default};

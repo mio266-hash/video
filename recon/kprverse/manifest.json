@@ -1,0 +1,2818 @@
+[
+  {
+    "url": "https://kprverse.com/",
+    "file": "index.html",
+    "bytes": 615300,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/favicon.svg",
+    "file": "assets\\kprverse.com\\favicon-c665fd1d.svg",
+    "bytes": 2026,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/entry.06ae7dd6.js",
+    "file": "assets\\kprverse.com\\_nuxt\\entry.06ae7dd6-b83d9d61.js",
+    "bytes": 703992,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/entry.6ad9710f.css",
+    "file": "assets\\kprverse.com\\_nuxt\\entry.6ad9710f-ad0a6c83.css",
+    "bytes": 36230,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/default.75443837.js",
+    "file": "assets\\kprverse.com\\_nuxt\\default.75443837-f3bc7b3e.js",
+    "bytes": 4666,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-simple.d69cc993.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-simple.d69cc993-91b13afd.js",
+    "bytes": 2729,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-layer.3955c3c0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-layer.3955c3c0-76c9b91d.js",
+    "bytes": 3955,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-burger.101ca905.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-burger.101ca905-03363bdb.js",
+    "bytes": 556,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-progress.179247ef.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-progress.179247ef-4084d00b.js",
+    "bytes": 830,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useRaf.8e9baa1f.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useRaf.8e9baa1f-f10740cd.js",
+    "bytes": 557,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-submenu.245ca81e.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-submenu.245ca81e-e2efea06.js",
+    "bytes": 14984,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/dot-caption.fac65cd6.js",
+    "file": "assets\\kprverse.com\\_nuxt\\dot-caption.fac65cd6-f57e247c.js",
+    "bytes": 1467,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/dot.c532f8d2.js",
+    "file": "assets\\kprverse.com\\_nuxt\\dot.c532f8d2-7f068b70.js",
+    "bytes": 492,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/hacky-text.f3e4f1f1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\hacky-text.f3e4f1f1-e05dcabd.js",
+    "bytes": 2367,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useScrollTrigger.ba02cc74.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useScrollTrigger.ba02cc74-6ca51f3e.js",
+    "bytes": 494,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/link-hover.019dbd21.js",
+    "file": "assets\\kprverse.com\\_nuxt\\link-hover.019dbd21-1b49a38b.js",
+    "bytes": 1418,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/nuxt-link.3fa09d98.js",
+    "file": "assets\\kprverse.com\\_nuxt\\nuxt-link.3fa09d98-a12872c1.js",
+    "bytes": 4355,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet-info.17b49943.js",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet-info.17b49943-8e11196c.js",
+    "bytes": 2468,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/client-only.840f27e0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\client-only.840f27e0-549f85bb.js",
+    "bytes": 466,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/disconnect.fc037725.js",
+    "file": "assets\\kprverse.com\\_nuxt\\disconnect.fc037725-1d0c063f.js",
+    "bytes": 118,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/detail-corner.9d97614c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\detail-corner.9d97614c-1b7bda57.js",
+    "bytes": 312,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet.3cb15262.js",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet.3cb15262-4676da7f.js",
+    "bytes": 645,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/chevron.ba26e643.js",
+    "file": "assets\\kprverse.com\\_nuxt\\chevron.ba26e643-0f03b43d.js",
+    "bytes": 327,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet-store.487a8c1d.js",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet-store.487a8c1d-8afa643e.js",
+    "bytes": 318068,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/index.77e4f8bb.js",
+    "file": "assets\\kprverse.com\\_nuxt\\index.77e4f8bb-d5887301.js",
+    "bytes": 2805,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-wallet-connect.6a8b6cc9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-wallet-connect.6a8b6cc9-3b91971a.js",
+    "bytes": 2125,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-close.4a1fb98b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-close.4a1fb98b-a38ccefb.js",
+    "bytes": 1471,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/hover-sfx.d3eb925f.js",
+    "file": "assets\\kprverse.com\\_nuxt\\hover-sfx.d3eb925f-9fe89090.js",
+    "bytes": 779,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/close-stroke.ae1b4f79.js",
+    "file": "assets\\kprverse.com\\_nuxt\\close-stroke.ae1b4f79-461fc2cb.js",
+    "bytes": 337,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet-connect.c9879d10.js",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet-connect.c9879d10-4b60057c.js",
+    "bytes": 195,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-submenu-protocol.8e086ec2.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-submenu-protocol.8e086ec2-0b0f399d.js",
+    "bytes": 5389,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-submenu-nav.4fd52bec.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-submenu-nav.4fd52bec-1f5b21c2.js",
+    "bytes": 1128,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/scroll-to.afbc46a6.js",
+    "file": "assets\\kprverse.com\\_nuxt\\scroll-to.afbc46a6-c79b1411.js",
+    "bytes": 315,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/index.6c8f1534.js",
+    "file": "assets\\kprverse.com\\_nuxt\\index.6c8f1534-178d4fd5.js",
+    "bytes": 10536,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/dom-component.59802661.js",
+    "file": "assets\\kprverse.com\\_nuxt\\dom-component.59802661-109d57f6.js",
+    "bytes": 9199,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/index-default.25f36e61.js",
+    "file": "assets\\kprverse.com\\_nuxt\\index-default.25f36e61-36d8cbd9.js",
+    "bytes": 20176,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/store.4d67c1b5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\store.4d67c1b5-6371c2cf.js",
+    "bytes": 1449,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/gozer-env.ed057cb2.js",
+    "file": "assets\\kprverse.com\\_nuxt\\gozer-env.ed057cb2-36e4eaa2.js",
+    "bytes": 3513,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/index.96993b34.js",
+    "file": "assets\\kprverse.com\\_nuxt\\index.96993b34-a6cf254c.js",
+    "bytes": 5610,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/create-canvas.f1f3dfa0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\create-canvas.f1f3dfa0-272cf5f5.js",
+    "bytes": 321,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/resize-observer.8438de8e.js",
+    "file": "assets\\kprverse.com\\_nuxt\\resize-observer.8438de8e-ffb0be84.js",
+    "bytes": 691,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/lerp.a6fc2763.js",
+    "file": "assets\\kprverse.com\\_nuxt\\lerp.a6fc2763-0d4b996d.js",
+    "bytes": 51,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/BreadCrumbUtils.d538bc05.js",
+    "file": "assets\\kprverse.com\\_nuxt\\BreadCrumbUtils.d538bc05-bf0489e4.js",
+    "bytes": 134,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame-submenu-citizen.5534b8b8.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame-submenu-citizen.5534b8b8-1ed8dfc3.js",
+    "bytes": 2992,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/copy-to-clipboard.763f5884.js",
+    "file": "assets\\kprverse.com\\_nuxt\\copy-to-clipboard.763f5884-41629ae1.js",
+    "bytes": 1269,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/citizen-store.582df822.js",
+    "file": "assets\\kprverse.com\\_nuxt\\citizen-store.582df822-61e7fc7b.js",
+    "bytes": 9960,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/gallery-store.5790f012.js",
+    "file": "assets\\kprverse.com\\_nuxt\\gallery-store.5790f012-dea82186.js",
+    "bytes": 4016,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/index.fc62596f.js",
+    "file": "assets\\kprverse.com\\_nuxt\\index.fc62596f-912d7235.js",
+    "bytes": 470,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Share.bfa2527b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\Share.bfa2527b-b6377684.js",
+    "bytes": 872,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/constants.a4ba8ea6.js",
+    "file": "assets\\kprverse.com\\_nuxt\\constants.a4ba8ea6-e3d6a3fb.js",
+    "bytes": 320,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/icon-mark.6a36bc13.js",
+    "file": "assets\\kprverse.com\\_nuxt\\icon-mark.6a36bc13-65645aab.js",
+    "bytes": 1561,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-audio.b6627974.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-audio.b6627974-79c82506.js",
+    "bytes": 1084,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-console.4f0b6602.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-console.4f0b6602-246b6002.js",
+    "bytes": 438,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/console.9f34ad85.js",
+    "file": "assets\\kprverse.com\\_nuxt\\console.9f34ad85-6f2f161d.js",
+    "bytes": 272,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-frame.c417e0a7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-frame.c417e0a7-dfa0ceeb.js",
+    "bytes": 4436,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-smooth-scroll.da673673.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-smooth-scroll.da673673-4fad95fb.js",
+    "bytes": 931,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-nav-mobile.a36db1a5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-nav-mobile.a36db1a5-1862e8b1.js",
+    "bytes": 1133,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/logo-kpr.901144ad.js",
+    "file": "assets\\kprverse.com\\_nuxt\\logo-kpr.901144ad-400f82e3.js",
+    "bytes": 1803,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-subnav-mobile.319c9844.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-subnav-mobile.319c9844-5319e4de.js",
+    "bytes": 2363,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-popup-gallery.76499567.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-popup-gallery.76499567-78f04f24.js",
+    "bytes": 1685,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-main.648fe380.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-main.648fe380-3960485b.js",
+    "bytes": 3338,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/button-base.fcb21acb.js",
+    "file": "assets\\kprverse.com\\_nuxt\\button-base.fcb21acb-7415c5b9.js",
+    "bytes": 266,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-popup.374369d8.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-popup.374369d8-cbbce51f.js",
+    "bytes": 2099,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/corner-cut-svg.5682ed03.js",
+    "file": "assets\\kprverse.com\\_nuxt\\corner-cut-svg.5682ed03-dc64603b.js",
+    "bytes": 789,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/svg-points.8b5cb69b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\svg-points.8b5cb69b-b10538f8.js",
+    "bytes": 6038,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/svg-points.vue.820f628b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\svg-points.vue.820f628b-8980e76c.js",
+    "bytes": 1397,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/svg-points.1d380baa.css",
+    "file": "assets\\kprverse.com\\_nuxt\\svg-points.1d380baa-faedea41.css",
+    "bytes": 534,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/get-corner-cut-points.ec30f92c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\get-corner-cut-points.ec30f92c-f85a0e60.js",
+    "bytes": 370,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/video-overlay.3bc35911.js",
+    "file": "assets\\kprverse.com\\_nuxt\\video-overlay.3bc35911-bde21cdb.js",
+    "bytes": 4527,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useTouch.9e273c30.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useTouch.9e273c30-1ca085e8.js",
+    "bytes": 3284,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/pause.20fc7f40.js",
+    "file": "assets\\kprverse.com\\_nuxt\\pause.20fc7f40-e5114ff3.js",
+    "bytes": 541,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/transition-wipe.849c0049.js",
+    "file": "assets\\kprverse.com\\_nuxt\\transition-wipe.849c0049-88c4287c.js",
+    "bytes": 2503,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-inner-page.a06f5181.js",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-inner-page.a06f5181-2814369e.js",
+    "bytes": 621,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/preloader.e444b63c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\preloader.e444b63c-469a7877.js",
+    "bytes": 4243,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-menu.38b2c6ef.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-menu.38b2c6ef-2382c5b0.js",
+    "bytes": 8073,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/menu-nav-item.6fa0bd93.js",
+    "file": "assets\\kprverse.com\\_nuxt\\menu-nav-item.6fa0bd93-18217515.js",
+    "bytes": 2149,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Storyblok.9a2be67e.js",
+    "file": "assets\\kprverse.com\\_nuxt\\Storyblok.9a2be67e-02deadc0.js",
+    "bytes": 605,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-opensea.32dbd9a7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-opensea.32dbd9a7-e6d173ff.js",
+    "bytes": 693,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/opensea.f09f2ed8.js",
+    "file": "assets\\kprverse.com\\_nuxt\\opensea.f09f2ed8-d47945f0.js",
+    "bytes": 2115,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/language-select.bbc6dc77.js",
+    "file": "assets\\kprverse.com\\_nuxt\\language-select.bbc6dc77-0b8d59fd.js",
+    "bytes": 2359,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/live-counter.877b6af0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\live-counter.877b6af0-e8893330.js",
+    "bytes": 714,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useStory.7ede488d.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useStory.7ede488d-9f5cdae0.js",
+    "bytes": 434,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet-errors.8090c52c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet-errors.8090c52c-16506f8f.js",
+    "bytes": 1895,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mint-popup-error.11ed0eb3.js",
+    "file": "assets\\kprverse.com\\_nuxt\\mint-popup-error.11ed0eb3-b4ede208.js",
+    "bytes": 1384,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mint-popup-error.60605844.css",
+    "file": "assets\\kprverse.com\\_nuxt\\mint-popup-error.60605844-fbb901d0.css",
+    "bytes": 7494,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-console.ca5b98b0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-console.ca5b98b0-3b61396d.js",
+    "bytes": 5539,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-console-loading.79e623cb.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-console-loading.79e623cb-c6244b61.js",
+    "bytes": 1939,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/console-window.46800808.js",
+    "file": "assets\\kprverse.com\\_nuxt\\console-window.46800808-fb0096ed.js",
+    "bytes": 5432,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/render-rich-text.de63406c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\render-rich-text.de63406c-51fd808c.js",
+    "bytes": 2495,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/console-bg.59fb8e8c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\console-bg.59fb8e8c-d8ee3961.js",
+    "bytes": 520,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/widescreen-warning.b5e18376.js",
+    "file": "assets\\kprverse.com\\_nuxt\\widescreen-warning.b5e18376-e8dbefcc.js",
+    "bytes": 2863,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/landscape-warning.3babe151.js",
+    "file": "assets\\kprverse.com\\_nuxt\\landscape-warning.3babe151-5969e2e5.js",
+    "bytes": 1427,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ohno.b6939f3a.js",
+    "file": "assets\\kprverse.com\\_nuxt\\ohno.b6939f3a-e56d5ba2.js",
+    "bytes": 112,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/version.a6356020.js",
+    "file": "assets\\kprverse.com\\_nuxt\\version.a6356020-5f9f4a3d.js",
+    "bytes": 322,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/_...slug_.72e73443.js",
+    "file": "assets\\kprverse.com\\_nuxt\\_...slug_.72e73443-ec788d3b.js",
+    "bytes": 1089,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useHeadKPR.c3330723.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useHeadKPR.c3330723-31314c02.js",
+    "bytes": 1315,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/content-home.8ec15717.js",
+    "file": "assets\\kprverse.com\\_nuxt\\content-home.8ec15717-3a1a40cd.js",
+    "bytes": 1999,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-footer.e0e92b45.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-footer.e0e92b45-fb3797a7.js",
+    "bytes": 5395,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/footer-link.4865af08.js",
+    "file": "assets\\kprverse.com\\_nuxt\\footer-link.4865af08-26385cd2.js",
+    "bytes": 1414,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/external.15041658.js",
+    "file": "assets\\kprverse.com\\_nuxt\\external.15041658-ce1aac8b.js",
+    "bytes": 424,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/icon-download.811b554c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\icon-download.811b554c-ce383902.js",
+    "bytes": 312,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/download.ec3784a1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\download.ec3784a1-c3c458a1.js",
+    "bytes": 413,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-region.977cc335.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-region.977cc335-2c0066af.js",
+    "bytes": 488,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-round.452c9fe5.css",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-round.452c9fe5-31da0834.css",
+    "bytes": 686,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-round.a6d34ea1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-round.a6d34ea1-5baeff8b.js",
+    "bytes": 1181,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/achievement.6a4a11a8.js",
+    "file": "assets\\kprverse.com\\_nuxt\\achievement.6a4a11a8-d8de0ccb.js",
+    "bytes": 7703,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/three-object.b70b8d57.js",
+    "file": "assets\\kprverse.com\\_nuxt\\three-object.b70b8d57-a6a6860c.js",
+    "bytes": 969,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/three.module.c9112413.js",
+    "file": "assets\\kprverse.com\\_nuxt\\three.module.c9112413-f7ac4cef.js",
+    "bytes": 486129,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/utils.a6ae9268.js",
+    "file": "assets\\kprverse.com\\_nuxt\\utils.a6ae9268-41434974.js",
+    "bytes": 1758,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/dom-element.35f09cfb.js",
+    "file": "assets\\kprverse.com\\_nuxt\\dom-element.35f09cfb-f0a78f8c.js",
+    "bytes": 1078,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/map.f85ac1c9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\map.f85ac1c9-38c5d26a.js",
+    "bytes": 18212,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.292a5b70.js",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.292a5b70-a7c76745.js",
+    "bytes": 3948,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/simple-three.1b842056.js",
+    "file": "assets\\kprverse.com\\_nuxt\\simple-three.1b842056-e10be140.js",
+    "bytes": 763,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/index.d22011ff.js",
+    "file": "assets\\kprverse.com\\_nuxt\\index.d22011ff-ef40103d.js",
+    "bytes": 12234,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/drawing.d211013c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\drawing.d211013c-da98de96.js",
+    "bytes": 2072,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/tweakpane.c9bbc2ba.js",
+    "file": "assets\\kprverse.com\\_nuxt\\tweakpane.c9bbc2ba-2380ea85.js",
+    "bytes": 229277,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/circle.29cefe4c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\circle.29cefe4c-f7a979f2.js",
+    "bytes": 973,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/sector.800fc1ed.js",
+    "file": "assets\\kprverse.com\\_nuxt\\sector.800fc1ed-ee38a224.js",
+    "bytes": 4012,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/in-range.d69fbb78.js",
+    "file": "assets\\kprverse.com\\_nuxt\\in-range.d69fbb78-005ab7e8.js",
+    "bytes": 111,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/layout-mint.cc7d19e9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\layout-mint.cc7d19e9-da5923a5.js",
+    "bytes": 2168,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/layout-sandbox.f7b08c7f.js",
+    "file": "assets\\kprverse.com\\_nuxt\\layout-sandbox.f7b08c7f-de2cf7cd.js",
+    "bytes": 292,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/stats.min.f5726cc9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\stats.min.f5726cc9-1b54790b.js",
+    "bytes": 2239,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/error-component.19c689b7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\error-component.19c689b7-fe0fb386.js",
+    "bytes": 1170,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/disconnect.dbea693a.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\disconnect.dbea693a-0447170e.svg",
+    "bytes": 677,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/metamask.f6cef8ad.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\metamask.f6cef8ad-ca4ad16d.svg",
+    "bytes": 6041,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet-connect.8f65a07f.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet-connect.8f65a07f-30cb50e4.svg",
+    "bytes": 1148,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/gallery-popup.8f46d23e.png",
+    "file": "assets\\kprverse.com\\_nuxt\\gallery-popup.8f46d23e-4f1f8062.png",
+    "bytes": 97058,
+    "contentType": "image/png"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-on.7c7aaf3e.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-on.7c7aaf3e-cd1fa1d9.svg",
+    "bytes": 1237,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-off.cce427cc.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-off.cce427cc-f4eb72d7.svg",
+    "bytes": 572,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/fullscreen.342f5cf0.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\fullscreen.342f5cf0-0e44d6b8.svg",
+    "bytes": 463,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-ring-white.ee7d8a24.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-ring-white.ee7d8a24-05ac5a0b.svg",
+    "bytes": 1260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-triangles.8c5d75b0.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-triangles.8c5d75b0-ca429396.svg",
+    "bytes": 290,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-audio-cta-ring.ac9090b0.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-audio-cta-ring.ac9090b0-7b80b12d.svg",
+    "bytes": 617,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-audio-cta-ring-m.9405220e.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-audio-cta-ring-m.9405220e-046b9e8f.svg",
+    "bytes": 949,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/icon.6fcb44b2.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\icon.6fcb44b2-0fd990ce.svg",
+    "bytes": 671,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/reconnect.29337c2a.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\reconnect.29337c2a-40925748.svg",
+    "bytes": 1056,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-barcode.643a8800.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-barcode.643a8800-187843b8.svg",
+    "bytes": 10912,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mainnet.50f65c55.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\mainnet.50f65c55-98568b41.svg",
+    "bytes": 546,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/resize.d8df7245.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\resize.d8df7245-9966ff9e.svg",
+    "bytes": 4828,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.e88034b4.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.e88034b4-13ff1e6a.svg",
+    "bytes": 1078,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ohno.5849cafc.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\ohno.5849cafc-205d3633.svg",
+    "bytes": 2617,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/footer_kpr.034b6b12.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\footer_kpr.034b6b12-d874c49f.svg",
+    "bytes": 3436,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Home.3f2d3f45.css",
+    "file": "assets\\kprverse.com\\_nuxt\\Home.3f2d3f45-9603cfdc.css",
+    "bytes": 53144,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/custom-material.3e023a0d.css",
+    "file": "assets\\kprverse.com\\_nuxt\\custom-material.3e023a0d-93d9c98e.css",
+    "bytes": 7958,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Home.0d973127.js",
+    "file": "assets\\kprverse.com\\_nuxt\\Home.0d973127-3aa3bb63.js",
+    "bytes": 222413,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loader-globals.d8a67046.js",
+    "file": "assets\\kprverse.com\\_nuxt\\loader-globals.d8a67046-47d8f632.js",
+    "bytes": 100666,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/globals.bade40a1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\globals.bade40a1-9ee350f2.js",
+    "bytes": 349,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/LoaderMixin.13fbd445.js",
+    "file": "assets\\kprverse.com\\_nuxt\\LoaderMixin.13fbd445-fd40cc2d.js",
+    "bytes": 3480,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/custom-material.8570572a.js",
+    "file": "assets\\kprverse.com\\_nuxt\\custom-material.8570572a-d55c522d.js",
+    "bytes": 54989,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/MathUtils.08fed4e9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\MathUtils.08fed4e9-da637ea7.js",
+    "bytes": 2309,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/load-font.bdf13add.js",
+    "file": "assets\\kprverse.com\\_nuxt\\load-font.bdf13add-78a86c59.js",
+    "bytes": 4515,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/number-pad.7e255fcb.js",
+    "file": "assets\\kprverse.com\\_nuxt\\number-pad.7e255fcb-f13bbbe2.js",
+    "bytes": 87,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/random-int.6625ac30.js",
+    "file": "assets\\kprverse.com\\_nuxt\\random-int.6625ac30-2ea8a114.js",
+    "bytes": 70,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/modulo.a5a4be50.js",
+    "file": "assets\\kprverse.com\\_nuxt\\modulo.a5a4be50-55fd11e5.js",
+    "bytes": 48,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/camera.17fed500.js",
+    "file": "assets\\kprverse.com\\_nuxt\\camera.17fed500-5e35b03c.js",
+    "bytes": 1823,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/journal",
+    "file": "assets\\kprverse.com\\journal-b1b04500.bin",
+    "bytes": 649353,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media",
+    "file": "assets\\kprverse.com\\media-f281b804.bin",
+    "bytes": 682192,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/gallery",
+    "file": "assets\\kprverse.com\\gallery-ff3828e5.bin",
+    "bytes": 602317,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/about",
+    "file": "assets\\kprverse.com\\about-60d999b2.bin",
+    "bytes": 801811,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/footer_kpr.034b6b12.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\footer_kpr.034b6b12-691625c6.svg",
+    "bytes": 3436,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/legal/privacy-policy",
+    "file": "assets\\kprverse.com\\legal\\privacy-policy-0c372085.bin",
+    "bytes": 647250,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/legal/terms-of-service",
+    "file": "assets\\kprverse.com\\legal\\terms-of-service-343eebb9.bin",
+    "bytes": 689901,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/legal/legal-license",
+    "file": "assets\\kprverse.com\\legal\\legal-license-6fe7001a.bin",
+    "bytes": 651025,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-triangles.8c5d75b0.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-triangles.8c5d75b0-74a87619.svg",
+    "bytes": 290,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-audio-cta-ring.ac9090b0.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-audio-cta-ring.ac9090b0-cb8dcc20.svg",
+    "bytes": 617,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-audio-cta-ring-m.9405220e.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-audio-cta-ring-m.9405220e-2edc8a66.svg",
+    "bytes": 949,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/protocol",
+    "file": "assets\\kprverse.com\\protocol-6fc2d571.bin",
+    "bytes": 635417,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mainnet.50f65c55.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\mainnet.50f65c55-c99a820f.svg",
+    "bytes": 546,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/resize.d8df7245.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\resize.d8df7245-296d375b.svg",
+    "bytes": 4828,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.e88034b4.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.e88034b4-08f6538a.svg",
+    "bytes": 1078,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ohno.5849cafc.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\ohno.5849cafc-350a5413.svg",
+    "bytes": 2617,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Be%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/string",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bs.srcset%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/e",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/t",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/String(e",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/null==(r=window.location",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/mpeg;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/mp3;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/ogg;%20codecs=",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/wav;%20codecs=",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/wav",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/aac;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/x-caf;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/x-m4a;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/m4a;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/x-m4b;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/m4b;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/x-mp4;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/mp4;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/webm;%20codecs=",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/mp4;%20codecs=",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/x-flac;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/flac;",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/audio/UI_menu_rollover.mp3",
+    "file": "assets\\kprverse.com\\audio\\UI_menu_rollover-d01f3356.mp3",
+    "bytes": 10874,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/audio/UI_menu_text_rollover.mp3",
+    "file": "assets\\kprverse.com\\audio\\UI_menu_text_rollover-d9f31d6b.mp3",
+    "bytes": 12959,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-all",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-image",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-video",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-audio",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/fontSize",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhyteInktrapVariable.7999c8d9.woff2",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhyteInktrapVariable.7999c8d9-25e77266.woff2",
+    "bytes": 201232,
+    "contentType": "font/woff2"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhyteInktrapVariable.e74bb15c.woff",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhyteInktrapVariable.e74bb15c-4472af83.woff",
+    "bytes": 258664,
+    "contentType": "font/woff"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhyteInktrapVariable.d1d13179.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhyteInktrapVariable.d1d13179-b9cf251e.ttf",
+    "bytes": 567564,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhytePlusVariable.703e8fca.woff2",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhytePlusVariable.703e8fca-ca3e8309.woff2",
+    "bytes": 250032,
+    "contentType": "font/woff2"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhytePlusVariable.97bfd2fd.woff",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhytePlusVariable.97bfd2fd-90c74e50.woff",
+    "bytes": 326644,
+    "contentType": "font/woff"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhytePlusVariable.a4374f0d.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhytePlusVariable.a4374f0d-1b2a0fe8.ttf",
+    "bytes": 799004,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhyteVariable.8506f1e8.woff2",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhyteVariable.8506f1e8-16c5cd30.woff2",
+    "bytes": 191416,
+    "contentType": "font/woff2"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhyteVariable.db468688.woff",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhyteVariable.db468688-5f6a520f.woff",
+    "bytes": 245552,
+    "contentType": "font/woff"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ABCWhyteVariable.03b6c8a0.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\ABCWhyteVariable.03b6c8a0-ccb8c655.ttf",
+    "bytes": 545096,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/HexaframeCF-Bold.6373d9c0.otf",
+    "file": "assets\\kprverse.com\\_nuxt\\HexaframeCF-Bold.6373d9c0-e44e62b9.otf",
+    "bytes": 39239,
+    "contentType": "font/otf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/IBMPlexMono-Regular.0b129200.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\IBMPlexMono-Regular.0b129200-253d516e.ttf",
+    "bytes": 112140,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/IBMPlexMono-Text.714436a8.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\IBMPlexMono-Text.714436a8-41f194d4.ttf",
+    "bytes": 112080,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/IBMPlexMono-Medium.50f39f34.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\IBMPlexMono-Medium.50f39f34-22d4fca0.ttf",
+    "bytes": 113392,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/IBMPlexMono-Bold.d0db2b99.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\IBMPlexMono-Bold.d0db2b99-324b6c1a.ttf",
+    "bytes": 114392,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/PPFraktionSans-Bold.9b28b898.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\PPFraktionSans-Bold.9b28b898-6f7385dc.ttf",
+    "bytes": 87160,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/PPFraktionSans-Medium.9956017d.ttf",
+    "file": "assets\\kprverse.com\\_nuxt\\PPFraktionSans-Medium.9956017d-cc599403.ttf",
+    "bytes": 86524,
+    "contentType": "font/ttf"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/disconnect.dbea693a.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\disconnect.dbea693a-e93f9f37.svg",
+    "bytes": 677,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/import.meta.url",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/metamask.f6cef8ad.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\metamask.f6cef8ad-ae25eaa8.svg",
+    "bytes": 6041,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/wallet-connect.8f65a07f.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\wallet-connect.8f65a07f-4f5c6246.svg",
+    "bytes": 1148,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/FX_TBL_Transition.mp3",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/images/",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/images_fullbleed/",
+    "file": "assets\\kprverse.com\\images_fullbleed-c054ca4f.bin",
+    "bytes": 608928,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/gallery-popup.8f46d23e.png%22",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-on.7c7aaf3e.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-on.7c7aaf3e-aba71d6c.svg",
+    "bytes": 1237,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-off.cce427cc.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-off.cce427cc-44010162.svg",
+    "bytes": 572,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/fullscreen.342f5cf0.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\fullscreen.342f5cf0-8e54ec80.svg",
+    "bytes": 463,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-on.7c7aaf3e.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-on.7c7aaf3e-8072c75e.svg",
+    "bytes": 1237,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-off.cce427cc.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-off.cce427cc-b70c269a.svg",
+    "bytes": 572,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/video-overlay%20full%20fixed",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/video-overlay",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-ring-white.ee7d8a24.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-ring-white.ee7d8a24-92da5708.svg",
+    "bytes": 1260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-triangles.8c5d75b0.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-triangles.8c5d75b0-52a3f4fb.svg",
+    "bytes": 290,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-audio-cta-ring.ac9090b0.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-audio-cta-ring.ac9090b0-c4f55c57.svg",
+    "bytes": 617,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-audio-cta-ring-m.9405220e.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-audio-cta-ring-m.9405220e-e5c805ce.svg",
+    "bytes": 949,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/audio/UI_menu_OPEN.mp3",
+    "file": "assets\\kprverse.com\\audio\\UI_menu_OPEN-386a8e91.mp3",
+    "bytes": 25052,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/audio/UI_menu_CLOSE.mp3",
+    "file": "assets\\kprverse.com\\audio\\UI_menu_CLOSE-9a666a43.mp3",
+    "bytes": 21716,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/icon.6fcb44b2.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\icon.6fcb44b2-4934c231.svg",
+    "bytes": 671,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/reconnect.29337c2a.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\reconnect.29337c2a-35e83e09.svg",
+    "bytes": 1056,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-barcode.643a8800.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-barcode.643a8800-deb1925a.svg",
+    "bytes": 10912,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mainnet.50f65c55.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\mainnet.50f65c55-4e57f642.svg",
+    "bytes": 546,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/resize.d8df7245.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\resize.d8df7245-6b1a3700.svg",
+    "bytes": 4828,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.e88034b4.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.e88034b4-5e4f390a.svg",
+    "bytes": 1078,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/ohno.5849cafc.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\ohno.5849cafc-0babd5c0.svg",
+    "bytes": 2617,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/footer_kpr.034b6b12.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\footer_kpr.034b6b12-5b884025.svg",
+    "bytes": 3436,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bt.icon.filename%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/image/jpeg%22",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/.6",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/image/png",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bs.icon.filename%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-ring-white.ee7d8a24.svg#linear-gradient",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-ring-white.ee7d8a24-bd395ba1.svg",
+    "bytes": 1260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-ring-white.ee7d8a24.svg#linear-gradient-2",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-ring-white.ee7d8a24-4ef3cb3f.svg",
+    "bytes": 1260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-barcode.643a8800.svg#pattern0",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-barcode.643a8800-8241f474.svg",
+    "bytes": 10912,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.e88034b4.svg#paint0_linear_3249_14003",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.e88034b4-1e7fb161.svg",
+    "bytes": 1078,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7BU%7Dproject-intro/trailer-side-media.webp",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/svg/degrees.svg",
+    "file": "assets\\kprverse.com\\svg\\degrees-3f512968.svg",
+    "bytes": 3647,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bs%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bi%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/svg/double-arrow-right.svg",
+    "file": "assets\\kprverse.com\\svg\\double-arrow-right-d78e5ffb.svg",
+    "bytes": 373,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/svg/measurement-lines.svg",
+    "file": "assets\\kprverse.com\\svg\\measurement-lines-ec6ac140.svg",
+    "bytes": 6249,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7BU%7Dcollection/face-traits.webp",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/svg/arrow-down.svg",
+    "file": "assets\\kprverse.com\\svg\\arrow-down-0651a0e0.svg",
+    "bytes": 227,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7B%60$%7BU%7Dtableau/$%7Be.idTableau%7D/second-layer/flow-$%7Be.iFlow%7D/set-$%7Be.iSet%7D/$%7Be.prefix%7D.webp%60%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7BU%7Dtableau/$%7Be.data.id%7D/second-layer/extras/details.webp",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/svg/simple-arrow-right.svg",
+    "file": "assets\\kprverse.com\\svg\\simple-arrow-right-b351c8c4.svg",
+    "bytes": 241,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bt%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/t.uri",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/i.path",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/o.path",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/r",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_text_animation_loop.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_text_animation_loop-1f03d898.mp3",
+    "bytes": 14627,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/img1",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/videos/trailer/keepers-teaser-1080.mp4",
+    "file": "assets\\kprverse.com\\videos\\trailer\\keepers-teaser-1080-9818ccf6.mp4",
+    "bytes": 72290979,
+    "contentType": "video/mp4"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/videoWrap",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/videos/project/topo-landing",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/video/mp4;%20codecs=",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/video/webm",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mediaWrap",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mediaInner",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mediaEl",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/videos/collection/OBJECT-FX_001_CLEAN_1",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_character_carousel_1.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_character_carousel_1-5c8e24de.mp3",
+    "bytes": 8672,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_character_carousel_2.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_character_carousel_2-ea671d9a.mp3",
+    "bytes": 8432,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_character_carousel_3.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_character_carousel_3-27d1da69.mp3",
+    "bytes": 8432,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/images/collection/character-1.png",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_flow_transition_RELEASE.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_flow_transition_RELEASE-429ecbb3.mp3",
+    "bytes": 23801,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/character-light/character-light-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\character-light\\character-light-0-f323888f.json",
+    "bytes": 10472,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/character-light/character-light-1.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\character-light\\character-light-1-53ca4667.json",
+    "bytes": 10472,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/character-light/character-light-2.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\character-light\\character-light-2-9dbae458.json",
+    "bytes": 5854,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/kai/kai-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\kai\\kai-0-805d5c85.json",
+    "bytes": 4121,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/kai/kai-1.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\kai\\kai-1-270e6536.json",
+    "bytes": 4121,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/kai/kai-2.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\kai\\kai-2-4a70736c.json",
+    "bytes": 4121,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/kai/kai-3.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\kai\\kai-3-2f19558d.json",
+    "bytes": 3289,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/beam-ship/beam-ship-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\beam-ship\\beam-ship-0-736763a2.json",
+    "bytes": 4533,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/beam-ship/beam-ship-1.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\beam-ship\\beam-ship-1-b09bd0ec.json",
+    "bytes": 4533,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/keep/beam-ship/beam-ship-2.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\keep\\beam-ship\\beam-ship-2-f315fd73.json",
+    "bytes": 4533,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/factions/energy-left/energy-left-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\factions\\energy-left\\energy-left-0-ec3f8a3b.json",
+    "bytes": 5672,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/factions/energy-left/energy-left-1.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\factions\\energy-left\\energy-left-1-356887bc.json",
+    "bytes": 5459,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/factions/energy-right/energy-right-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\factions\\energy-right\\energy-right-0-5e030a0e.json",
+    "bytes": 5699,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/factions/energy-right/energy-right-1.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\factions\\energy-right\\energy-right-1-e0eff4b8.json",
+    "bytes": 5485,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/universe/beam/beam-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\universe\\beam\\beam-0-31ed6d34.json",
+    "bytes": 2987,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/universe/beam/beam-1.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\universe\\beam\\beam-1-12dbc81c.json",
+    "bytes": 2987,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/universe/beam/beam-2.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\universe\\beam\\beam-2-516e5682.json",
+    "bytes": 2987,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/universe/beam/beam-3.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\universe\\beam\\beam-3-ef582d3f.json",
+    "bytes": 2987,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/universe/beam/beam-4.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\universe\\beam\\beam-4-7fd58bf2.json",
+    "bytes": 2987,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/tableau/universe/magic/magic-0.json#json",
+    "file": "assets\\kprverse.com\\images\\tableau\\universe\\magic\\magic-0-8265c304.json",
+    "bytes": 12482,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_press_sheen.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_press_sheen-afc5e108.mp3",
+    "bytes": 40722,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/images/sheets/header-sprite.json#json",
+    "file": "assets\\kprverse.com\\images\\sheets\\header-sprite-198cfd75.json",
+    "bytes": 28183,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/images/sheets/logo-anim-low-res-0.json#json",
+    "file": "assets\\kprverse.com\\images\\sheets\\logo-anim-low-res-0-7338e844.json",
+    "bytes": 22533,
+    "contentType": "application/json"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio/FX_Wind.mp3",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_logo_intro_animation.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_logo_intro_animation-f52d9994.mp3",
+    "bytes": 137642,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/audio/FX_ALT_intro_animation.mp3",
+    "file": "assets\\kprverse.com\\audio\\FX_ALT_intro_animation-d9d12888.mp3",
+    "bytes": 86768,
+    "contentType": "audio/mpeg"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/e.uri",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/s.path",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/A",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/g",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/new%20Blob([s]",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/this.workerSourceURL",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Be.link%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bt.poster%7D",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/$%7Bt.src%7D$%7Bt.browserPrefix?",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/images/compressed/ktx/",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/images/compressed/webp/",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/content-page.db7927e9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\content-page.db7927e9-ed212084.js",
+    "bytes": 1929,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/render-bloks.481f950b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\render-bloks.481f950b-e4715898.js",
+    "bytes": 1203,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useComponentLoad.860551ed.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useComponentLoad.860551ed-6bc58870.js",
+    "bytes": 254,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/layer-under.86b3891a.js",
+    "file": "assets\\kprverse.com\\_nuxt\\layer-under.86b3891a-4da85511.js",
+    "bytes": 1046,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/layer-over.4b40e24c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\layer-over.4b40e24c-451bea0b.js",
+    "bytes": 940,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/global-reference.0411de79.js",
+    "file": "assets\\kprverse.com\\_nuxt\\global-reference.0411de79-64e25d5e.js",
+    "bytes": 799,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/journal-listing-hero.0d3cf5f7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\journal-listing-hero.0d3cf5f7-3431bfaf.js",
+    "bytes": 3026,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/featured-articles.b58c1ffb.js",
+    "file": "assets\\kprverse.com\\_nuxt\\featured-articles.b58c1ffb-31cd1412.js",
+    "bytes": 6406,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media.ee154af0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media.ee154af0-c95a7ccf.js",
+    "bytes": 2666,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/parallax-image.5224650e.js",
+    "file": "assets\\kprverse.com\\_nuxt\\parallax-image.5224650e-88a4dc3b.js",
+    "bytes": 2450,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/fade-text.99ec9a55.js",
+    "file": "assets\\kprverse.com\\_nuxt\\fade-text.99ec9a55-86133f24.js",
+    "bytes": 1021,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/link-arrow.62916202.js",
+    "file": "assets\\kprverse.com\\_nuxt\\link-arrow.62916202-926cdab6.js",
+    "bytes": 714,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/icon-next.92d61d14.js",
+    "file": "assets\\kprverse.com\\_nuxt\\icon-next.92d61d14-941d4aac.js",
+    "bytes": 290,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/next.bfda0346.js",
+    "file": "assets\\kprverse.com\\_nuxt\\next.bfda0346-355a0fa4.js",
+    "bytes": 339,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/icon-prev.795d9749.js",
+    "file": "assets\\kprverse.com\\_nuxt\\icon-prev.795d9749-8dfee26f.js",
+    "bytes": 290,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/bottom-0.0b930ade.js",
+    "file": "assets\\kprverse.com\\_nuxt\\bottom-0.0b930ade-7601eb7e.js",
+    "bytes": 186,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/dayjs.min.8c31fad1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\dayjs.min.8c31fad1-f1a162be.js",
+    "bytes": 6583,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useAnimateIn.c241e323.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useAnimateIn.c241e323-4ec019ed.js",
+    "bytes": 155,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/journal-listing-items.6df612f1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\journal-listing-items.6df612f1-940a9439.js",
+    "bytes": 4611,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/journal-listing-item.24aa1cc0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\journal-listing-item.24aa1cc0-5f12a00e.js",
+    "bytes": 2672,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/to-be-continued.11512970.js",
+    "file": "assets\\kprverse.com\\_nuxt\\to-be-continued.11512970-2f33a7e5.js",
+    "bytes": 3103,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/indented-title.77c0635d.js",
+    "file": "assets\\kprverse.com\\_nuxt\\indented-title.77c0635d-d341762a.js",
+    "bytes": 927,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/discord.737abc5a.js",
+    "file": "assets\\kprverse.com\\_nuxt\\discord.737abc5a-6877d816.js",
+    "bytes": 115,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/twitter.37424704.js",
+    "file": "assets\\kprverse.com\\_nuxt\\twitter.37424704-7ac377ee.js",
+    "bytes": 717,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/journal.1b1a9328.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\journal.1b1a9328-47ead071.svg",
+    "bytes": 3955,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/top-1.4e974381.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\top-1.4e974381-58c151ee.svg",
+    "bytes": 156,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/bottom-0.e2e11989.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\bottom-0.e2e11989-40d50b9f.svg",
+    "bytes": 186,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/discord.32ef3ec7.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\discord.32ef3ec7-e49b33ca.svg",
+    "bytes": 2941,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/journal.1b1a9328.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\journal.1b1a9328-0a5cb4ef.svg",
+    "bytes": 3955,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/top-1.4e974381.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\top-1.4e974381-dd14ec55.svg",
+    "bytes": 156,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/bottom-0.e2e11989.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\bottom-0.e2e11989-8a41e544.svg",
+    "bytes": 186,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/journal/our-origin-story",
+    "file": "assets\\kprverse.com\\journal\\our-origin-story-b4efafcf.bin",
+    "bytes": 637495,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/discord.32ef3ec7.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\discord.32ef3ec7-07078357.svg",
+    "bytes": 2941,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/media-content%20full%20object-cover",
+    "file": "assets\\kprverse.com\\media-content_full_object-cover-f542773b.bin",
+    "bytes": 609174,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/content-media.0b82e20e.js",
+    "file": "assets\\kprverse.com\\_nuxt\\content-media.0b82e20e-14669c6d.js",
+    "bytes": 2117,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-items.vue.8881a4aa.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media-items.vue.8881a4aa-cbb6dfac.js",
+    "bytes": 5034,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-items.0b43f6e0.css",
+    "file": "assets\\kprverse.com\\_nuxt\\media-items.0b43f6e0-88ba17e0.css",
+    "bytes": 3038,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/scroll-scale.74b9d8f3.js",
+    "file": "assets\\kprverse.com\\_nuxt\\scroll-scale.74b9d8f3-b8b4bf8a.js",
+    "bytes": 1010,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/touching-line.5a23d8b7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\touching-line.5a23d8b7-796e6ba4.js",
+    "bytes": 852,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/random-offset.5ee249dd.js",
+    "file": "assets\\kprverse.com\\_nuxt\\random-offset.5ee249dd-655020be.js",
+    "bytes": 596,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/flicker-animation.vue.ea6e92d0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\flicker-animation.vue.ea6e92d0-aab2c7ff.js",
+    "bytes": 981,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/console-text.4ed8d7ae.js",
+    "file": "assets\\kprverse.com\\_nuxt\\console-text.4ed8d7ae-f2aa5fc8.js",
+    "bytes": 1708,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/image-gallery.0e4a7981.js",
+    "file": "assets\\kprverse.com\\_nuxt\\image-gallery.0e4a7981-d3199386.js",
+    "bytes": 7166,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-intrinsic-size.2c8bcf34.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media-intrinsic-size.2c8bcf34-a1499e32.js",
+    "bytes": 1813,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/intrinsic-scale.es-modules.1631ed54.js",
+    "file": "assets\\kprverse.com\\_nuxt\\intrinsic-scale.es-modules.1631ed54-5d20aefa.js",
+    "bytes": 206,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-items.e56407bc.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media-items.e56407bc-5609112e.js",
+    "bytes": 1035,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/flicker-animation.43201052.js",
+    "file": "assets\\kprverse.com\\_nuxt\\flicker-animation.43201052-ed09b779.js",
+    "bytes": 174,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-image.b50c0543.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media-image.b50c0543-0e940bb9.js",
+    "bytes": 1943,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-audio.a54fc5a0.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media-audio.a54fc5a0-1596d919.js",
+    "bytes": 1235,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-player.8298f1c1.js",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-player.8298f1c1-3e270f7f.js",
+    "bytes": 3585,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-bar-wave.4835651a.js",
+    "file": "assets\\kprverse.com\\_nuxt\\audio-bar-wave.4835651a-f2def075.js",
+    "bytes": 1082,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-video.7af93806.js",
+    "file": "assets\\kprverse.com\\_nuxt\\media-video.7af93806-9fac3a83.js",
+    "bytes": 3378,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/btn-play.b67f4386.js",
+    "file": "assets\\kprverse.com\\_nuxt\\btn-play.b67f4386-1b4fc14c.js",
+    "bytes": 1329,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/circle.c67898ff.js",
+    "file": "assets\\kprverse.com\\_nuxt\\circle.c67898ff-990f86cb.js",
+    "bytes": 318,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/useIntersecting.7cce912a.js",
+    "file": "assets\\kprverse.com\\_nuxt\\useIntersecting.7cce912a-aafbd0b0.js",
+    "bytes": 586,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Video.9ad8bfd5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\Video.9ad8bfd5-bc5fb555.js",
+    "bytes": 323,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/triangle.d8f10579.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\triangle.d8f10579-aeb3004f.svg",
+    "bytes": 311,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/details.08197139.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\details.08197139-d41f109c.svg",
+    "bytes": 852,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/knowledge.29d4c77f.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\knowledge.29d4c77f-94f60d83.svg",
+    "bytes": 463,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/media-items%20frame-container-first%20over-only",
+    "file": "assets\\kprverse.com\\media-items_frame-container-first_over-only-6f1a9110.bin",
+    "bytes": 609198,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-audio%20media-audio-layer-under",
+    "file": "assets\\kprverse.com\\media-audio_media-audio-layer-under-d77c8eaa.bin",
+    "bytes": 609182,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/audio-player%20flex-col",
+    "file": "assets\\kprverse.com\\audio-player_flex-col-703e8043.bin",
+    "bytes": 608938,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/audio-bar-wave%20w-full%20h-full",
+    "file": "assets\\kprverse.com\\audio-bar-wave_w-full_h-full-a0b69859.bin",
+    "bytes": 608952,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-image%20landscape",
+    "file": "assets\\kprverse.com\\media-image_landscape-e98a286c.bin",
+    "bytes": 609154,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-content%20w-full",
+    "file": "assets\\kprverse.com\\media-content_w-full-3e48a5ea.bin",
+    "bytes": 609152,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-video",
+    "file": "assets\\kprverse.com\\media-video-798870df.bin",
+    "bytes": 619563,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-content",
+    "file": "assets\\kprverse.com\\media-content-98330a65.bin",
+    "bytes": 619567,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-video%20isWhite",
+    "file": "assets\\kprverse.com\\media-video_isWhite-d9c3bc2d.bin",
+    "bytes": 609150,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/media-image%20landscape%20isWhite",
+    "file": "assets\\kprverse.com\\media-image_landscape_isWhite-944ed8f7.bin",
+    "bytes": 609170,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/MediaImage",
+    "file": "assets\\kprverse.com\\MediaImage-1ad572f8.bin",
+    "bytes": 608916,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/MediaVideo",
+    "file": "assets\\kprverse.com\\MediaVideo-34b2eca9.bin",
+    "bytes": 608916,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/MediaAudio",
+    "file": "assets\\kprverse.com\\MediaAudio-8a51e26b.bin",
+    "bytes": 608916,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/gallery.885f3df7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\gallery.885f3df7-8234b3f1.js",
+    "bytes": 1909,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery.8e18efe8.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery.8e18efe8-9c440e6f.js",
+    "bytes": 2860,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter.9b328e53.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter.9b328e53-22ed54fb.js",
+    "bytes": 2611,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter-search.40591080.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter-search.40591080-a9bf3d84.js",
+    "bytes": 1489,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/shape-rounded-outline.cdad9e09.js",
+    "file": "assets\\kprverse.com\\_nuxt\\shape-rounded-outline.cdad9e09-e9cb8818.js",
+    "bytes": 1454,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter-trait.8b6e1c58.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter-trait.8b6e1c58-9256d612.js",
+    "bytes": 2032,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter-trait-value.0fa050c9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter-trait-value.0fa050c9-98c24f5a.js",
+    "bytes": 718,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/checkbox.9f0ddcb5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\checkbox.9f0ddcb5-d2ff2785.js",
+    "bytes": 428,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter-submit.d0997284.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter-submit.d0997284-b30dec6a.js",
+    "bytes": 519,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-grid.ef880dc5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-grid.ef880dc5-b58ff3f9.js",
+    "bytes": 4421,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter-remove.c634c2cd.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter-remove.c634c2cd-28980ee9.js",
+    "bytes": 655,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-filter-tag.b55fe5c9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-filter-tag.b55fe5c9-53b0c588.js",
+    "bytes": 937,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-not-found.74c0026c.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-not-found.74c0026c-99a1538b.js",
+    "bytes": 1356,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-grid-item.ebf3dcde.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-grid-item.ebf3dcde-83c6bc5b.js",
+    "bytes": 1929,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/tick.427d4bf7.js",
+    "file": "assets\\kprverse.com\\_nuxt\\tick.427d4bf7-ab9e890b.js",
+    "bytes": 78,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/the-gallery-detail-overlay.c5990992.js",
+    "file": "assets\\kprverse.com\\_nuxt\\the-gallery-detail-overlay.c5990992-39139a8f.js",
+    "bytes": 4925,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/button-view-on-opensea.fb935532.js",
+    "file": "assets\\kprverse.com\\_nuxt\\button-view-on-opensea.fb935532-aa417793.js",
+    "bytes": 603,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/button-view-on-opensea.684e9f5b.css",
+    "file": "assets\\kprverse.com\\_nuxt\\button-view-on-opensea.684e9f5b-746faf15.css",
+    "bytes": 5762,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-header.318870da.js",
+    "file": "assets\\kprverse.com\\_nuxt\\about-header.318870da-48466808.js",
+    "bytes": 6721,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/kpr-logo.25a55668.js",
+    "file": "assets\\kprverse.com\\_nuxt\\kpr-logo.25a55668-6e0b0fac.js",
+    "bytes": 116,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-kpr.ccbe167b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\about-kpr.ccbe167b-66aaf919.js",
+    "bytes": 6192,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-team.ffe28d02.js",
+    "file": "assets\\kprverse.com\\_nuxt\\about-team.ffe28d02-0b6d9e92.js",
+    "bytes": 2455,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-team-member.efe9efbf.js",
+    "file": "assets\\kprverse.com\\_nuxt\\about-team-member.efe9efbf-6cb0c287.js",
+    "bytes": 6024,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-team-spacer.f3314ab3.js",
+    "file": "assets\\kprverse.com\\_nuxt\\about-team-spacer.f3314ab3-6c65b6f1.js",
+    "bytes": 593,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-team-info.15cb40c9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\about-team-info.15cb40c9-f382058e.js",
+    "bytes": 1237,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/arrow-external.59a038d5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\arrow-external.59a038d5-7939bc65.js",
+    "bytes": 414,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/left-mask.2efbaa5b.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\left-mask.2efbaa5b-b5fa6493.svg",
+    "bytes": 429,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/right-mask.5df05fe6.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\right-mask.5df05fe6-4bdb4800.svg",
+    "bytes": 619,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/kpr-logo.b4e3b3eb.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\kpr-logo.b4e3b3eb-90a76223.svg",
+    "bytes": 1907,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/k.57c1349e.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\k.57c1349e-962916b7.svg",
+    "bytes": 684,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/p.cb132707.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\p.cb132707-4c0f24e1.svg",
+    "bytes": 680,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/r.b68bd0a5.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\r.b68bd0a5-aec98868.svg",
+    "bytes": 742,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/heading.6136a3bd.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\heading.6136a3bd-dcf5a342.svg",
+    "bytes": 3124,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/twitter.2862a3ee.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\twitter.2862a3ee-7bda35d5.svg",
+    "bytes": 1123,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/artstation.0a2bb312.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\artstation.0a2bb312-0236442e.svg",
+    "bytes": 568,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-team-card-desktop.4dc70f6a.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\about-team-card-desktop.4dc70f6a-fa4c3d38.svg",
+    "bytes": 479,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/about-team-card-mobile.cfb1a6ac.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\about-team-card-mobile.cfb1a6ac-28b89fb5.svg",
+    "bytes": 436,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/kpr-logo.b4e3b3eb.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\kpr-logo.b4e3b3eb-71c5ca6c.svg",
+    "bytes": 1907,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/left-mask.2efbaa5b.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\left-mask.2efbaa5b-77804e00.svg",
+    "bytes": 429,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/right-mask.5df05fe6.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\right-mask.5df05fe6-2de34d78.svg",
+    "bytes": 619,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/heading.6136a3bd.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\heading.6136a3bd-358545f2.svg",
+    "bytes": 3124,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/twitter.2862a3ee.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\twitter.2862a3ee-b2ec448b.svg",
+    "bytes": 1123,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/artstation.0a2bb312.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\artstation.0a2bb312-f41b8be3.svg",
+    "bytes": 568,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/k.57c1349e.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\k.57c1349e-6aa1d989.svg",
+    "bytes": 684,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/p.cb132707.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\p.cb132707-a30413d0.svg",
+    "bytes": 680,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/r.b68bd0a5.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\r.b68bd0a5-b535647f.svg",
+    "bytes": 742,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/media-content%20hero",
+    "file": "assets\\kprverse.com\\media-content_hero-f22b6f37.bin",
+    "bytes": 609148,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/article-body.c7736d84.js",
+    "file": "assets\\kprverse.com\\_nuxt\\article-body.c7736d84-0c9b7369.js",
+    "bytes": 574,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/legal-heading.be67baaa.js",
+    "file": "assets\\kprverse.com\\_nuxt\\legal-heading.be67baaa-5df79b4a.js",
+    "bytes": 1207,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/legal-text.2194375f.js",
+    "file": "assets\\kprverse.com\\_nuxt\\legal-text.2194375f-f5e6669d.js",
+    "bytes": 1358,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/content-protocol.e707f02f.js",
+    "file": "assets\\kprverse.com\\_nuxt\\content-protocol.e707f02f-df7655e4.js",
+    "bytes": 1941,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Protocol.8090d243.css",
+    "file": "assets\\kprverse.com\\_nuxt\\Protocol.8090d243-574f3a39.css",
+    "bytes": 14749,
+    "contentType": "text/css"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/Protocol.63606f05.js",
+    "file": "assets\\kprverse.com\\_nuxt\\Protocol.63606f05-f0685768.js",
+    "bytes": 43667,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.e88034b4.svg?inline#paint0_linear_3249_14003",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.e88034b4-52c3a0ed.svg",
+    "bytes": 1078,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/oh-no.08c49e01.js",
+    "file": "assets\\kprverse.com\\_nuxt\\oh-no.08c49e01-013742c6.js",
+    "bytes": 1279,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/404.f39921a9.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\404.f39921a9-6eee5022.svg",
+    "bytes": 2578,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/404.f39921a9.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\404.f39921a9-9a4123ea.svg",
+    "bytes": 2578,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-ring-white.ee7d8a24.svg?inline%22#linear-gradient",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-ring-white.ee7d8a24-2025efb7.svg",
+    "bytes": 1260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-ring-white.ee7d8a24.svg?inline%22#linear-gradient-2",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-ring-white.ee7d8a24-8168819f.svg",
+    "bytes": 1260,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/loading-barcode.643a8800.svg?inline%22#pattern0",
+    "file": "assets\\kprverse.com\\_nuxt\\loading-barcode.643a8800-e5a3a169.svg",
+    "bytes": 10912,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/rotate.e88034b4.svg?inline%22#paint0_linear_3249_14003",
+    "file": "assets\\kprverse.com\\_nuxt\\rotate.e88034b4-27a2901f.svg",
+    "bytes": 1078,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/journal.1b1a9328.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\journal.1b1a9328-c7308522.svg",
+    "bytes": 3955,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-content",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/top-1.4e974381.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\top-1.4e974381-f7508e6c.svg",
+    "bytes": 156,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/bottom-0.e2e11989.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\bottom-0.e2e11989-15710ba7.svg",
+    "bytes": 186,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/discord.32ef3ec7.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\discord.32ef3ec7-fbd1d09a.svg",
+    "bytes": 2941,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/article-text.81a4dfab.js",
+    "file": "assets\\kprverse.com\\_nuxt\\article-text.81a4dfab-3c74ac19.js",
+    "bytes": 815,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/article-quote.f00a19a5.js",
+    "file": "assets\\kprverse.com\\_nuxt\\article-quote.f00a19a5-5216001e.js",
+    "bytes": 875,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/article-heading.f2908e9e.js",
+    "file": "assets\\kprverse.com\\_nuxt\\article-heading.f2908e9e-3a4d5bc1.js",
+    "bytes": 2882,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/article-hero.76f805c9.js",
+    "file": "assets\\kprverse.com\\_nuxt\\article-hero.76f805c9-2b8edf06.js",
+    "bytes": 2260,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/article-image.28e7b3e2.js",
+    "file": "assets\\kprverse.com\\_nuxt\\article-image.28e7b3e2-46c03c4f.js",
+    "bytes": 2313,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/corner-br.67488a7b.js",
+    "file": "assets\\kprverse.com\\_nuxt\\corner-br.67488a7b-c7b9bcee.js",
+    "bytes": 117,
+    "contentType": "application/javascript"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/bottom-1.3ef9d193.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\bottom-1.3ef9d193-6eb7c4e7.svg",
+    "bytes": 187,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/corner-br.8fc74044.svg",
+    "file": "assets\\kprverse.com\\_nuxt\\corner-br.8fc74044-77e6965a.svg",
+    "bytes": 306,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/bottom-1.3ef9d193.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\bottom-1.3ef9d193-6eff089f.svg",
+    "bytes": 187,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/corner-br.8fc74044.svg?inline",
+    "file": "assets\\kprverse.com\\_nuxt\\corner-br.8fc74044-ccaf0a51.svg",
+    "bytes": 306,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/journal/media-content%20full%20object-cover",
+    "file": "assets\\kprverse.com\\journal\\media-content_full_object-cover-2750c155.bin",
+    "bytes": 609406,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/journal/media-content",
+    "file": "assets\\kprverse.com\\journal\\media-content-cd6eda64.bin",
+    "bytes": 609370,
+    "contentType": "text/html;charset=utf-8"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-items",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/MediaImage",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/MediaVideo",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/MediaAudio",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-items%20frame-container-first%20over-only",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/triangle.d8f10579.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\triangle.d8f10579-d737b984.svg",
+    "bytes": 311,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/details.08197139.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\details.08197139-a681f402.svg",
+    "bytes": 852,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/knowledge.29d4c77f.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\knowledge.29d4c77f-0b1294c4.svg",
+    "bytes": 463,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/images%20relative%20flex-1",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media-intrinsic-size",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-player",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-player%20flex-col",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-bar-wave%20w-full%20h-full",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/audio-bar-wave",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/video-duration%20type-caption2%20desktop-only",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/images/collection/card-left-01.png",
+    "file": "assets\\kprverse.com\\images\\collection\\card-left-01-54776961.png",
+    "bytes": 309503,
+    "contentType": "image/png"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/imgWrap",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/images/general/square-aspect.jpg",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media__inner",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media__gradientOverlayWrap",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/mediaImg",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/media__gradientOverlay",
+    "error": "403 Forbidden"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/left-mask.2efbaa5b.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\left-mask.2efbaa5b-23ca9df5.svg",
+    "bytes": 429,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/right-mask.5df05fe6.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\right-mask.5df05fe6-faa52296.svg",
+    "bytes": 619,
+    "contentType": "image/svg+xml"
+  },
+  {
+    "url": "https://kprverse.com/_nuxt/kpr-logo.b4e3b3eb.svg?inline%22",
+    "file": "assets\\kprverse.com\\_nuxt\\kpr-logo.b4e3b3eb-4d6b51e2.svg",
+    "bytes": 1907,
+    "contentType": "image/svg+xml"
+  }
+]
