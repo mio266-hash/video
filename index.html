@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Works · Gallery</title>
+  <meta name="description" content="A poster & artwork gallery." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="#" class="logo">
+      <span class="logo-mark">◇</span>
+      <span class="logo-text">WORKS</span>
+    </a>
+    <nav class="nav">
+      <a href="#gallery" class="nav-link active">Gallery</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-eyebrow">Portfolio · 2026</p>
+      <h1 class="hero-title">
+        Collected <em>Works</em><br />
+        &amp; Posters
+      </h1>
+      <p class="hero-sub">A growing wall of pieces I love.</p>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="gallery" id="gallery"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <p>—— end of the wall ——</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" aria-label="Close">×</button>
+    <img class="lightbox-img" alt="" />
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
